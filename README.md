@@ -24,6 +24,30 @@
 
 ---
 
+## 2026-11-05 — 27B retest after migrating to X99
+
+The existing R9700 and Ubuntu/services were moved from Ryzen 7 5700X / 32GB DDR4 to
+JGINYUE X99-TI D3 PLUS / Xeon E5-2696 v3 / 128GB DDR3. **For the tested 27B workloads,
+overall performance stayed close:** standard 27B was effectively unchanged; abliterated
+27B prose improved while long-document decode slowed moderately. This is a finite
+functional/performance check, not completed long-term stability qualification.
+
+| Chinese prose, mean of two runs | Old host | X99 host |
+|---|---:|---:|
+| Standard 27B | 66.11 token/s | 66.32 token/s |
+| Abliterated 27B | 44.53 token/s | 60.02 token/s |
+
+本轮27B日常表现整体接近：标准版基本持平；无审核版中文约快35%、长文生成约慢8%。
+代码失败、事实扩大和两条KFD切换报错均保留，不能把“能运行”写成全部校验通过。
+Current total contexts are **163840 abliterated / 145000 standard**; the older tables below
+remain dated historical measurements. Kernel/firmware and one context setting also changed,
+so these are not controlled CPU-only results.
+
+**[27B comparison and validation report](docs/x99-27b-retest-20261105.md)** ·
+**[per-run outputs and validation](results/2026-11-05-x99-27b-retest.json)**.
+
+---
+
 ## Hardware / 硬件配置
 
 Historical Vulkan environment below. The 2026-10-13 session used kernel **7.0.0-38-generic**

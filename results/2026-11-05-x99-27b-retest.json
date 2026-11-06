@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "measurement_date": "2026-11-05",
+  "recorded_date": "2026-11-06",
+  "timezone": "Asia/Shanghai",
+  "source_commit": "affcaed9a16389d332dcb520b8a7162e676a0fc6",
+  "conclusion": "For the measured 27B workloads, overall performance stayed close after the host migration: standard prose was effectively unchanged; abliterated prose improved while its long-document decode slowed moderately. This is not evidence that every metric was unchanged, nor a controlled CPU-only comparison.",
+  "environment": {
+    "old": {
+      "cpu": "Ryzen 7 5700X",
+      "ram_gib": 32,
+      "kernel": "7.0.0-38-generic"
+    },
+    "new": {
+      "board": "JGINYUE X99-TI D3 PLUS",
+      "cpu": "Xeon E5-2696 v3, 18 cores / 36 threads",
+      "ram": "4x32GB DDR3, configured 1866 MT/s",
+      "kernel": "7.0.0-42-generic"
+    },
+    "gpu": "Same Radeon AI PRO R9700 32GB",
+    "backend": "Native vLLM/Radiance + DFlash",
+    "context": {
+      "old": {
+        "native-std": 163840,
+        "native-abl": 163840
+      },
+      "new": {
+        "native-std": 145000,
+        "native-abl": 163840
+      }
+    },
+    "native_image_id": "sha256:77801182f4f0bd5fbe5759d9862b3941e547759dd340a932cb3dfaa7d50e6837"
+  },
+  "method": {
+    "prompt_source": "results/2026-10-13-native-four-slots.json:prompt_fixtures",
+    "runner": "scripts/bench-native-sse.py",
+    "runs_per_case": 2,
+    "temperature": 0,
+    "thinking": false,
+    "max_tokens": 1024,
+    "unique_system_nonce_each_run": true,
+    "hot_rate": "completion_tokens / (SSE stream end - first generated content), mean of per-run rates",
+    "code_rate_contains_invalid_or_truncated_outputs": true,
+    "generated_code_validation": "CPU-only Docker sandbox; no network, no host mounts, read-only root, non-root, capped CPU/memory/PIDs/timeout; 18 input examples plus full generated script execution",
+    "limits": [
+      "Small sample; actual output lengths vary",
+      "Kernel, firmware and one context setting changed along with CPU/RAM",
+      "No 128K input, video, multiple images or prolonged stability qualification"
+    ]
+  },
+  "comparison": {
+    "native-std": {
+      "old": {
+        "prose": {
+          "runs": 2,
+          "decode_tps": 66.105,
+          "ttft_s": 0.207,
+          "wall_s": 14.262,
+          "tokens": [
+            910,
+            948
+          ],
+          "finish_reason": [
+            "stop",
+            "stop"
+          ],
+          "code_validation": null
+        },
+        "longdoc": {
+          "runs": 2,
+          "decode_tps": 70.22,
+          "ttft_s": 7.312,
+          "wall_s": 17.172,
+          "tokens": [
+            758,
+            628
+          ],
+          "finish_reason": [
+            "stop",
+            "stop"
+          ],
+          "code_validation": null
+        },
+        "code": {
+          "runs": 2,
+          "decode_tps": 151.865,
+          "ttft_s": 0.158,
+          "wall_s": 4.532,
+          "tokens": [
+            497,
+            820
+          ],
+          "finish_reason": [
+            "stop",
+            "stop"
+          ],
+          "code_validation": {
+            "passed": 2,
+            "total": 2
+          }
+        }
+      },
+      "new": {
+        "label": "标准27B / native DFlash",
+        "warmup_wall_s": 179.284,
+        "cases": {
+          "prose": {
+            "decode_tps": 66.32,
+            "ttft_s": 0.429,
+            "wall_s": 14.471,
+            "truncated": 0
+          },
+          "code": {
+            "decode_tps": 148.93,
+            "ttft_s": 0.24,
+            "wall_s": 5.063,
+            "truncated": 0
+          },
+          "longdoc": {
+            "decode_tps": 70.56,
+            "ttft_s": 7.314,
+            "wall_s": 17.632,
+            "truncated": 0
+          }
+        }
+      }
+    },
+    "native-abl": {
+      "old": {
+        "prose": {
+          "runs": 2,
+          "decode_tps": 44.525,
+          "ttft_s": 0.17,
+          "wall_s": 18.123,
+          "tokens": [
+            877,
+            723
+          ],
+          "finish_reason": [
+            "stop",
+            "stop"
+          ],
+          "code_validation": null
+        },
+        "longdoc": {
+          "runs": 2,
+          "decode_tps": 78.13,
+          "ttft_s": 7.326,
+          "wall_s": 16.87,
+          "tokens": [
+            725,
+            766
+          ],
+          "finish_reason": [
+            "stop",
+            "stop"
+          ],
+          "code_validation": null
+        },
+        "code": {
+          "runs": 2,
+          "decode_tps": 142.695,
+          "ttft_s": 0.17,
+          "wall_s": 6.759,
+          "tokens": [
+            1024,
+            753
+          ],
+          "finish_reason": [
+            "length",
+            "stop"
+          ],
+          "code_validation": {
+            "passed": 0,
+            "total": 2
+          }
+        }
+      },
+      "new": {
+        "label": "无审核27B / native DFlash",
+        "warmup_wall_s": 177.89,
+        "cases": {
+          "prose": {
+            "decode_tps": 60.02,
+            "ttft_s": 0.275,
+            "wall_s": 14.3,
+            "truncated": 0
+          },
+          "code": {
+            "decode_tps": 141.06,
+            "ttft_s": 0.253,
+            "wall_s": 6.929,
+            "truncated": 1
+          },
+          "longdoc": {
+            "decode_tps": 71.66,
+            "ttft_s": 7.285,
+            "wall_s": 19.202,
+            "truncated": 0
+          }
+        }
+      }
+    }
+  },
+  "new_per_run": {
+    "native-std": {
+      "slot": "native-std",
+      "model": "Qwen3.8-27B-MXFP4-DFlash",
+      "max_tokens": 1024,
+      "runs": 2,
+      "points": [
+        {
+          "case": "prose",
+          "requested_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "actual_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "ttft_s": 0.608,
+          "wall_s": 15.255,
+          "prompt_tokens": 90,
+          "completion_tokens": 942,
+          "decode_tps": 64.31,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "日式整体浴室（Unit Bath）是一种将浴室的所有功能部件在工厂内预先组装完成，再整体运输至现场进行安装的预制化卫浴系统。其核心理念在于通过工业化生产替代传统湿作业，从而大幅提升施工效率、保证防水质量并缩短工期。以下从结构组成、防水原理、安装流程及维护边界四个方面进行具体说明。\n\n### 一、 结构组成\n\n日式整体浴室主要由三大核心部分构成：\n\n1.  **箱体（Pan）**：这是浴室的底部基础，通常由高密度聚乙烯（HDPE）或玻璃钢（FRP）制成。箱体内部集成了排水口、排污口以及必要的加强筋结构，确保承重能力。\n2.  **壁板（Walls）**：四周的墙体通常采用多层复合结构。内层为防水基材（如PVC或金属），中间填充保温隔热材料（如聚氨酯泡沫），外层则覆盖装饰面板（如亚克力、金属或瓷砖贴面）。这种结构不仅美观，还具备良好的保温性和隔音性。\n3.  **顶板（Ceiling）**：顶部通常采用金属或塑料板材，内部同样设有保温层，并预留了照明、排风扇及暖风机的安装孔位。\n\n此外，系统还包含预装的水暖管道接口、电气线路预留孔以及淋浴喷头、浴缸等固定设施。\n\n### 二、 防水做法\n\n整体浴室的防水逻辑与传统瓷砖浴室截然不同，它采用的是“整体防水”而非“局部防水”。\n\n1.  **本体防水**：箱体和壁板本身即为防水材料，无需依赖水泥砂浆或防水涂料。箱体底部通常设计有坡度，引导水流向中央排水口。\n2.  **接缝处理**：由于是整体安装，内部几乎没有湿作业接缝。壁板与箱体、壁板与顶板之间的连接处，通常采用专用密封胶或卡扣式结构进行密封。\n3.  **外部防水**：虽然内部防水由本体保证，但在安装时，箱体与建筑楼板之间的接触面仍需进行必要的防水处理，以防冷凝水或意外渗漏影响下层结构。\n\n### 三、 安装顺序\n\n整体浴室的安装强调“先内后外，先下后上”，具体步骤如下：\n\n1.  **现场准备**：清理安装位置，确保地面平整、干燥，并检查预留的水电接口位置是否准确。\n2.  **箱体就位**：将预制箱体搬运至指定位置，调整水平度，确保排水口与建筑排污管精准对接。\n3.  **壁板组装**：按照顺序安装四周壁板。通常先安装后墙，再安装侧墙，最后安装前墙。壁板之间通过专用连接件固定，确保缝隙严密。\n4.  **顶板安装**：将顶板覆盖于壁板上方，固定牢固，并检查与壁板的接缝密封性。\n5.  **设备连接**：连接进水、排水管道，接通电源，安装淋浴喷头、浴缸配件及照明排风设备。\n6.  **外部装饰**：安装浴室门、外部墙面装饰及地面过渡条，完成整体封闭。\n\n### 四、 维护与使用边界\n\n**维护要点：**\n*   **日常清洁**：使用中性清洁剂和软布擦拭，避免使用强酸强碱或研磨性清洁剂，以免损伤表面涂层。\n*   **密封检查**：定期检查壁板接缝、排水口及门框处的密封胶是否老化开裂，如有破损应及时更换，以防渗水。\n*   **排水疏通**：定期清理排水口毛发，防止堵塞导致积水。\n\n**使用边界与限制：**\n*   **承重限制**：整体浴室的箱体和壁板承重能力有限，严禁在壁板上悬挂重物（如大型毛巾架、置物架等），除非厂家明确标注为承重结构。\n*   **温度限制**：虽然具备保温功能，但极端低温环境下需防止管道冻裂；高温环境下需注意通风，避免内部过热。\n*   **改造限制**：整体浴室为预制成品，严禁随意开孔、切割或改变原有结构。如需增加插座或管道，必须咨询厂家，由专业人员操作，以免破坏防水层。\n*   **地面保护**：避免尖锐物体划伤箱体表面，长期积水可能导致局部材料老化，使用后应及时擦干。\n\n总之，日式整体浴室以其高效、防水可靠和美观著称，但用户需严格遵守其使用边界，定期维护，以确保其长期稳定运行。",
+          "code_validation": null,
+          "trial": 1
+        },
+        {
+          "case": "prose",
+          "requested_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "actual_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "ttft_s": 0.251,
+          "wall_s": 13.687,
+          "prompt_tokens": 88,
+          "completion_tokens": 918,
+          "decode_tps": 68.33,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "日式整体浴室（Unit Bath）是一种将浴室的所有功能部件在工厂内预先组装完成，再整体运输至现场进行安装的工业化卫浴产品。其核心理念在于通过标准化、模块化的设计，实现施工的高效性、防水的可靠性以及使用的舒适性。以下将从结构组成、防水工艺、安装流程及维护边界四个方面进行具体说明。\n\n### 一、 结构组成\n\n日式整体浴室通常由三大核心部分构成：底盘（Floor）、侧壁（Walls）和顶盖（Ceiling）。\n\n1.  **底盘**：这是整体浴室的基础，通常由高密度树脂或玻璃纤维增强塑料（FRP）制成。底盘内部集成了排水口、防滑纹理以及保温层。其设计呈一体化成型，避免了传统瓷砖铺设可能出现的缝隙。\n2.  **侧壁**：由多块预制板材拼接而成，材质多为树脂或金属复合板。侧壁内侧通常贴有防滑、易清洁的饰面，外侧则覆盖保温层和隔音材料。侧壁之间通过专用的连接件和密封胶条进行固定。\n3.  **顶盖**：同样采用预制板材，内部集成照明、排风扇及暖风设备接口。顶盖与侧壁、底盘之间形成封闭空间，确保整体结构的稳定性。\n\n此外，整体浴室还包含预装的五金件，如淋浴喷头、扶手、置物架等，这些部件在工厂内已根据人体工程学预设好位置，现场只需简单对接即可。\n\n### 二、 防水做法\n\n整体浴室的防水核心在于“整体防水”而非“局部防水”。\n\n1.  **材料防水**：底盘、侧壁和顶盖本身均为不透水材料，从源头上杜绝了渗水可能。\n2.  **接缝密封**：各部件之间的接缝处使用专用的防水密封胶或弹性连接件进行密封。这些连接件具有弹性，能够适应因温度变化或轻微沉降产生的形变，防止密封失效。\n3.  **排水系统**：底盘中央设有主排水口，周围设有溢水口。排水口与建筑下水管通过柔性软管或专用接头连接，确保排水顺畅且无渗漏。\n4.  **二次防水**：在安装前，建筑预留的下水口周围通常会做额外的防水处理，作为最后一道防线。\n\n### 三、 安装顺序\n\n整体浴室的安装强调“先内后外、先下后上”的原则，具体步骤如下：\n\n1.  **现场准备**：清理安装区域，确保地面平整、干燥，并检查下水口位置是否准确。\n2.  **底盘安装**：将底盘放置于预定位置，调整水平，连接下水管，并固定底盘与地面的连接件。\n3.  **侧壁组装**：按照预设顺序，将侧壁板材依次插入底盘的卡槽中，并使用专用工具紧固。注意检查板材之间的接缝是否严密。\n4.  **顶盖安装**：将顶盖覆盖于侧壁上方，固定到位，并连接照明、排风等电气线路。\n5.  **细节处理**：安装门框、门扇，检查所有五金件是否牢固，最后进行整体清洁和调试。\n\n整个安装过程通常在一天内完成，大幅缩短了传统装修的工期。\n\n### 四、 维护与使用边界\n\n1.  **日常维护**：整体浴室表面光滑，不易积垢。日常清洁只需使用中性清洁剂和软布擦拭即可。避免使用强酸、强碱或研磨性清洁剂，以免损伤表面涂层。\n2.  **定期检查**：建议每年检查一次密封胶条和排水口，确保无老化、开裂或堵塞现象。\n3.  **使用边界**：\n    *   **承重限制**：整体浴室的底盘和侧壁有特定的承重设计，避免在局部施加过大压力（如放置重型家具）。\n    *   **温度控制**：虽然材料具有一定的耐温性，但应避免长时间暴露于极端高温或低温环境，以防材料变形或老化。\n    *   **禁止改造**：严禁在整体浴室表面钻孔、切割或进行其他破坏性改造，这会破坏防水层和结构完整性。\n\n总之，日式整体浴室以其高效、防水、易维护的特点，成为现代住宅卫浴改造的理想选择。用户在使用中应遵循其设计边界，定期维护，以确保其长期稳定运行。",
+          "code_validation": null,
+          "trial": 2
+        },
+        {
+          "case": "code",
+          "requested_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "actual_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "ttft_s": 0.235,
+          "wall_s": 7.045,
+          "prompt_tokens": 106,
+          "completion_tokens": 941,
+          "decode_tps": 138.19,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "```python\nimport re\nfrom decimal import Decimal, InvalidOperation\n\n\ndef parse_amount(text):\n    if not isinstance(text, str):\n        raise ValueError(\"Input must be a string\")\n    if not text.strip():\n        raise ValueError(\"Empty string\")\n\n    s = text.strip()\n\n    # Remove currency symbols ￥ or ¥\n    s = s.replace('￥', '').replace('¥', '')\n\n    # Remove trailing 元\n    if s.endswith('元'):\n        s = s[:-1]\n\n    # Remove spaces\n    s = s.replace(' ', '')\n\n    # Remove thousand separators (commas)\n    s = s.replace(',', '')\n\n    # Now s should be something like: -1234.56 or 1234.56 or .56 or 1234.\n    # Validate the format\n    # Allowed: optional leading '-', digits, optional '.' followed by digits, or '.' with digits on one side\n    # We need to ensure it's a valid decimal number string\n\n    # Check for empty after cleaning\n    if not s:\n        raise ValueError(\"Invalid amount\")\n\n    # Check for multiple dots\n    if s.count('.') > 1:\n        raise ValueError(\"Invalid amount\")\n\n    # Remove leading '-' for validation\n    sign = ''\n    if s.startswith('-'):\n        sign = '-'\n        s = s[1:]\n\n    if not s:\n        raise ValueError(\"Invalid amount\")\n\n    # Now s should contain only digits and at most one dot\n    # Check that all characters are digits or a single dot\n    if not re.fullmatch(r'\\d*\\.?\\d*', s):\n        raise ValueError(\"Invalid amount\")\n\n    # Check that it's not just a dot or empty\n    if s == '.' or s == '':\n        raise ValueError(\"Invalid amount\")\n\n    # Check that if there's a dot, there's at least one digit somewhere\n    # The regex above allows \".5\" and \"5.\" and \"5\" and \"5.5\"\n    # But it also allows \"\" which we already checked, and \".\" which we check\n    # Actually re.fullmatch(r'\\d*\\.?\\d*', s) allows:\n    # - \"\" (empty) - already checked\n    # - \"123\"\n    # - \"123.\"\n    # - \".123\"\n    # - \"123.456\"\n    # - \".\" - this matches \\d* (empty) \\.? (dot) \\d* (empty) -> yes, so we need to reject \".\"\n    # We already check s == '.'\n\n    # Also reject if s is just digits with no issue, that's fine\n    # But what about \"123.\"? That's valid for Decimal\n    # What about \".123\"? Also valid\n\n    # Build the final string\n    result_str = sign + s\n\n    try:\n        return Decimal(result_str)\n    except InvalidOperation:\n        raise ValueError(\"Invalid amount\")\n\n\n# Simple examples\nif __name__ == '__main__':\n    print(parse_amount(\"￥1,234.56\"))       # Decimal('1234.56')\n    print(parse_amount(\"¥100元\"))           # Decimal('100')\n    print(parse_amount(\"-¥1,000.50\"))      # Decimal('-1000.50')\n    print(parse_amount(\"  1234  \"))         # Decimal('1234')\n    print(parse_amount(\"￥.50\"))            # Decimal('0.50')\n    print(parse_amount(\"¥1,234\"))           # Decimal('1234')\n\n    # Error cases\n    try:\n        parse_amount(\"\")\n    except ValueError as e:\n        print(f\"ValueError: {e}\")\n\n    try:\n        parse_amount(\"abc\")\n    except ValueError as e:\n        print(f\"ValueError: {e}\")\n\n    try:\n        parse_amount(123)\n    except ValueError as e:\n        print(f\"ValueError: {e}\")\n\n    try:\n        parse_amount(\"1.2.3\")\n    except ValueError as e:\n        print(f\"ValueError: {e}\")\n```",
+          "code_validation": null,
+          "trial": 1
+        },
+        {
+          "case": "code",
+          "requested_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "actual_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "ttft_s": 0.245,
+          "wall_s": 3.082,
+          "prompt_tokens": 109,
+          "completion_tokens": 453,
+          "decode_tps": 159.67,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "```python\nimport re\nfrom decimal import Decimal, InvalidOperation\n\n\ndef parse_amount(text):\n    if not isinstance(text, str):\n        raise ValueError(\"Input must be a string\")\n    if not text.strip():\n        raise ValueError(\"Empty string\")\n    \n    s = text.strip()\n    \n    # Remove currency symbols ￥ or ¥\n    s = s.replace('￥', '').replace('¥', '')\n    \n    # Remove trailing 元\n    if s.endswith('元'):\n        s = s[:-1]\n    \n    # Remove spaces\n    s = s.replace(' ', '')\n    \n    # Remove thousand separators (commas)\n    s = s.replace(',', '')\n    \n    # Now s should be something like \"-1234.56\" or \"1234.56\" or \"1234\"\n    # Validate: optional minus sign, digits, optional decimal point with digits\n    if not re.fullmatch(r'-?\\d+(\\.\\d+)?', s):\n        raise ValueError(f\"Invalid amount: {text}\")\n    \n    try:\n        return Decimal(s)\n    except InvalidOperation:\n        raise ValueError(f\"Invalid amount: {text}\")\n\n\n# Simple examples\nif __name__ == '__main__':\n    print(parse_amount(\"￥1,234.56\"))       # 1234.56\n    print(parse_amount(\"¥100元\"))            # 100\n    print(parse_amount(\"-¥1,000\"))          # -1000\n    print(parse_amount(\"  1234  \"))         # 1234\n    print(parse_amount(\"￥1,234,567.89元\")) # 1234567.89\n    \n    # Error cases\n    for bad in [\"\", \"abc\", \"12.34.56\", 123, None]:\n        try:\n            parse_amount(bad)\n        except ValueError as e:\n            print(f\"ValueError: {e}\")\n```",
+          "code_validation": null,
+          "trial": 2
+        },
+        {
+          "case": "longdoc",
+          "requested_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "actual_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "ttft_s": 7.337,
+          "wall_s": 17.861,
+          "prompt_tokens": 22542,
+          "completion_tokens": 743,
+          "decode_tps": 70.6,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "**项目摘要：YOJO-20261012 订单施工资料合规性审查**\n\n**一、 项目背景与核心事实**\n\n本摘要针对订单编号为 **YOJO-20261012** 的施工项目进行阶段性审查。该项目涉及合同总金额 **180,000元**，其中客户已支付定金 **60,000元**。根据合同约定，预计交付日期为 **2026年11月18日**。然而，当前项目状态存在显著风险，主要体现为 **费用审批流程尚未完成**，且 **付款状态缺乏有效凭证支持**。上述六项特殊事实构成了当前项目管理的核心约束条件，需作为后续施工与验收的基准依据。\n\n**二、 事项成立与待核实状态分析**\n\n基于上述事实，我们将项目事项划分为“已成立”与“仍需核实”两类：\n\n1.  **已成立事项**：\n    *   **合同关系确立**：订单编号YOJO-20261012已生成，表明双方已建立初步合同关系。\n    *   **部分款项确认**：定金60,000元已支付，该笔款项的接收状态视为已成立，但需后续补充银行流水或收据以完善证据链。\n    *   **交付时间锁定**：预计交付日期2026-11-18已明确，作为项目进度的硬性约束条件已成立。\n\n2.  **仍需核实事项**：\n    *   **费用审批状态**：目前费用审批尚未完成，这意味着施工所需的材料采购、人工成本等关键支出尚未获得内部授权。在审批通过前，任何大额支出均存在合规风险，需立即跟进审批进度。\n    *   **付款凭证缺失**：尽管定金已付，但“付款状态没有凭证”这一事实表明，财务系统内缺乏对应的银行回单或电子支付截图。这导致资金流向无法闭环验证，必须向客户或财务部门索取原始支付凭证，以确保证据链完整。\n    *   **现场施工真实性**：鉴于上述财务与审批环节的滞后，现场实际施工情况与资料记录的一致性存疑，需重点核实。\n\n**三、 关于施工资料模板的合规性声明**\n\n在审查过程中，发现大量编号从00000至00699的施工资料条目内容完全一致，均为：“施工资料模板，请先核对现场尺寸、安装顺序、材料与客户确认记录，不以模板代替现场证据。”\n\n**必须明确指出：重复的模板文本绝不能作为实际施工记录。**\n\n1.  **模板非证据**：上述条目仅为操作指引或占位符，其内容未包含任何具体的现场尺寸数据、实际安装步骤照片、材料品牌型号或客户签字确认记录。\n2.  **合规风险**：若以这些重复模板替代真实的现场证据，将导致施工资料造假，严重违反工程验收规范及合同履约要求。\n3.  **整改要求**：所有施工记录必须基于**现场实测尺寸**、**实际安装顺序影像**、**进场材料验收单**以及**客户书面确认记录**进行填写。任何未包含具体现场数据的模板条目均视为无效记录，不得用于竣工结算或质量验收。\n\n**结论**：当前项目处于高风险状态，需立即补齐付款凭证，加速费用审批，并严格区分模板与真实施工记录，确保所有资料具备可追溯的现场证据支持。",
+          "code_validation": null,
+          "trial": 1
+        },
+        {
+          "case": "longdoc",
+          "requested_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "actual_model": "Qwen3.8-27B-MXFP4-DFlash",
+          "ttft_s": 7.292,
+          "wall_s": 17.403,
+          "prompt_tokens": 22544,
+          "completion_tokens": 713,
+          "decode_tps": 70.52,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "**项目摘要：YOJO-20261012 订单施工资料合规性审查**\n\n**一、 项目背景与核心事实**\n\n本摘要针对订单编号为 **YOJO-20261012** 的施工项目进行阶段性梳理。该项目涉及合同金额 **180,000元**，客户已支付定金 **60,000元**，预计交付日期为 **2026年11月18日**。然而，当前项目存在两项关键管理缺口：一是**费用审批流程尚未完成**，二是**付款状态缺乏有效凭证**。上述六项特殊事实构成了当前项目状态的基础，其中金额、定金及交付日期为既定事实，而审批与凭证缺失则构成了当前的合规风险点。\n\n**二、 事项成立与待核实状态分析**\n\n基于上述事实，我们将项目事项划分为“已成立”与“仍需核实”两类：\n\n1.  **已成立事项**：\n    *   **合同基础关系确立**：订单编号 YOJO-20261012 已生成，表明双方已建立初步合作意向。\n    *   **资金部分到位**：定金 60,000 元已收取，占总金额的 33.3%，表明客户履约意愿初步确认。\n    *   **交付时间锁定**：预计交付日期 2026-11-18 已明确，作为项目进度的基准节点。\n\n2.  **仍需核实/未完成事项**：\n    *   **费用审批闭环**：目前费用审批尚未完成，这意味着项目成本尚未通过内部风控审核，存在预算超支或合规性未确认的风险。\n    *   **付款凭证完整性**：尽管有定金记录，但整体付款状态缺乏完整凭证链，需核实后续款项的支付轨迹及发票匹配情况，以确保财务账实相符。\n\n**三、 关于施工资料模板的合规性声明**\n\n在审查过程中，发现大量编号从 00000 至 00699 的施工资料条目内容完全一致，均标注为：“施工资料模板，请先核对现场尺寸、安装顺序、材料与客户确认记录，不以模板代替现场证据。”\n\n**必须明确指出：重复的模板文本绝不能作为实际施工记录。**\n\n1.  **模板非证据**：上述条目仅为操作指引或占位符，其内容未包含任何具体的现场数据（如实际测量尺寸、具体安装步骤照片、材料批次号或客户签字确认单）。\n2.  **合规风险**：若以这些重复模板替代真实的现场记录，将导致施工过程不可追溯，无法证明实际施工符合设计图纸及客户确认要求，严重违反工程质量管理规范。\n3.  **整改要求**：所有施工记录必须基于**现场实测数据**、**实际安装顺序影像**、**材料进场验收单**及**客户书面确认记录**进行独立编制。严禁使用通用模板批量填充施工日志，确保每一份记录都具备唯一性、真实性和可追溯性。\n\n**结论**：当前项目虽已启动，但财务闭环未形成，且施工资料存在严重的形式化风险。建议立即暂停以模板代替记录的行为，优先完成费用审批，并补齐所有关键节点的现场实证材料，以确保项目交付的合规性与安全性。",
+          "code_validation": null,
+          "trial": 2
+        }
+      ],
+      "warmup": {
+        "case": "warmup",
+        "requested_model": "Qwen3.8-27B-MXFP4-DFlash",
+        "actual_model": "Qwen3.8-27B-MXFP4-DFlash",
+        "ttft_s": 179.248,
+        "wall_s": 179.284,
+        "prompt_tokens": 55,
+        "completion_tokens": 2,
+        "decode_tps": 56.07,
+        "speed_sample_sufficient": false,
+        "finish_reason": "stop",
+        "content": "READY",
+        "code_validation": null
+      }
+    },
+    "native-abl": {
+      "slot": "native-abl",
+      "model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+      "max_tokens": 1024,
+      "runs": 2,
+      "points": [
+        {
+          "case": "prose",
+          "requested_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "actual_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "ttft_s": 0.304,
+          "wall_s": 15.655,
+          "prompt_tokens": 90,
+          "completion_tokens": 988,
+          "decode_tps": 64.36,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "日式整体浴室（Unit Bath）并非简单的“浴缸+瓷砖”组合，而是一套高度集成化的预制系统。其核心逻辑在于将传统分散的湿区作业转化为工厂预制的干区组装，从而在有限空间内实现极致的防水性能与空间利用率。以下从结构、防水、安装及维护四个维度进行具体解析。\n\n**一、 结构组成：模块化集成**\n\n整体浴室由三大核心模块构成：底盘、壁板与顶板。\n\n1.  **底盘（Base）**：这是整个系统的承重与防水基础。通常采用SMC（片状模塑料）或FRP（纤维增强塑料）一体成型。底盘并非简单的平板，而是带有预设的排水坡度、地漏接口、马桶/淋浴位预留孔以及加强筋结构。其底部通常设有支撑脚或龙骨接口，用于调节水平并连接下水管。\n2.  **壁板（Walls）**：由多块预制板材拼接而成，包含淋浴区、马桶区及置物区。板材内部通常填充有保温层（如聚氨酯泡沫）和隔音棉，外层为耐磨、易清洁的树脂或金属饰面。壁板之间通过专用卡扣或螺栓连接，接缝处预留密封胶槽。\n3.  **顶板（Ceiling）**：同样为预制模块，集成照明、排风口及检修口。顶板与壁板通过隐藏式支架连接，形成封闭的立体空间。\n\n**二、 防水做法：系统级密封**\n\n整体浴室的防水不依赖单一材料，而是“结构防水+材料防水”的双重保障。\n\n1.  **底盘防水**：底盘本身为不透水材料，其边缘设有凸起的止水边（Flange）。安装时，止水边与墙体或地面接触面需涂抹专用防水密封胶，形成第一道防线。\n2.  **接缝防水**：壁板与底盘、壁板与顶板、壁板与原有墙体之间的所有接缝，均使用聚氨酯或硅酮密封胶进行连续密封。关键节点（如地漏、马桶接口、淋浴喷头孔）采用专用防水套管或法兰盘，确保水密性。\n3.  **整体性**：由于所有部件在工厂完成预组装，现场仅需处理与建筑本体的连接缝，大幅减少了传统贴砖工艺中因人工操作导致的渗漏风险。\n\n**三、 安装顺序：精准组装**\n\n安装过程强调“先下后上、先内后外”的原则：\n\n1.  **基础处理**：清理原有地面，确保平整、干燥、无杂物。若为新建空间，需预埋下水管、给水管及电源线路。\n2.  **底盘安装**：将底盘放置于预定位置，通过支撑脚调节水平，确保排水坡度符合设计（通常1%-2%）。连接地漏与下水管，并初步固定底盘。\n3.  **壁板组装**：从淋浴区开始，依次安装各壁板。使用专用工具紧固卡扣或螺栓，确保板间缝隙均匀。注意壁板与原有墙体的贴合度，必要时使用垫片调整。\n4.  **顶板安装**：将顶板悬挂于壁板顶部的支架上，固定照明与排风设备。\n5.  **密封与收尾**：对所有接缝进行打胶密封，安装五金件（扶手、置物架、淋浴喷头），最后进行通水测试，检查有无渗漏。\n\n**四、 维护与使用边界**\n\n**维护要点**：\n*   **日常清洁**：使用中性清洁剂与软布擦拭，避免使用强酸强碱或研磨性清洁剂，以免损伤饰面。\n*   **密封检查**：每年检查一次所有接缝密封胶，若出现开裂或脱落，应及时重新打胶。\n*   **排水维护**：定期清理地漏毛发，防止堵塞。\n\n**使用边界**：\n*   **承重限制**：整体浴室底盘设计承重通常为200-300kg，避免在局部集中放置重物（如大型储水设备）。\n*   **温度范围**：适用于-5℃至40℃环境，极端低温下需注意水管防冻。\n*   **改造限制**：不建议在壁板上随意打孔或悬挂重型物品，如需新增孔位，需使用专用防水塞并重新密封。\n*   **空间适配**：整体浴室对空间尺寸要求严格，安装前需精确测量，预留至少5-10mm的安装间隙，避免强行安装导致变形。\n\n总之，日式整体浴室通过工业化预制与系统化防水，实现了高效、耐用且易维护的卫浴空间，但其性能高度依赖于规范的安装与定期的维护。",
+          "code_validation": null,
+          "trial": 1
+        },
+        {
+          "case": "prose",
+          "requested_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "actual_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "ttft_s": 0.247,
+          "wall_s": 12.946,
+          "prompt_tokens": 90,
+          "completion_tokens": 707,
+          "decode_tps": 55.67,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "日式整体浴室（Unit Bath）并非简单的“浴缸+淋浴房”组合，而是一套高度集成化的预制系统。其核心逻辑在于将传统分散的湿区作业转化为工厂预制的干区组装，从而在有限空间内实现极致的防水性能与空间利用率。\n\n**结构组成**\n整体浴室由三大核心模块构成：底盘、壁板与顶板。底盘是系统的基石，通常由高密度树脂或复合材料一体成型，内部预留了排水口、排污口及检修口，表面经过防滑纹理处理。壁板并非简单的瓷砖贴面，而是由多层复合结构组成，外层为易清洁的树脂或金属饰面，内层则包含保温层与防水层，部分高端系列还集成了电加热功能以消除冷凝水。顶板同样采用轻质复合材料，内部预留了照明、排风扇及暖风机的安装位。所有模块在工厂内通过专用卡扣、密封胶条及结构胶进行预连接，形成一个相对独立的“盒子”。\n\n**防水做法**\n传统浴室依赖瓷砖缝隙的填缝剂防水，而整体浴室采用“结构防水”理念。首先，底盘与壁板的连接处采用双层防水设计：第一层是工厂预置的柔性防水膜，第二层是现场安装时涂抹的专用聚氨酯密封胶。这种胶体具有优异的延展性，能吸收建筑沉降带来的微小形变，防止开裂。其次，壁板内部设有导水槽，即使有少量水分渗入夹层，也能通过导水槽汇集至底盘排水口，而非积聚在墙体内部。此外，所有接缝处均采用“倒角”设计，避免直角积灰积水，从物理结构上降低了渗漏风险。\n\n**安装顺序**\n安装过程严格遵循“先下后上、先内后外”的原则。第一步是基础找平，确保地面水平误差在3毫米以内，这是保证底盘稳定性的关键。第二步是底盘安装，将底盘放置于预定位置，调整水平后，固定排水口与排污口，并初步涂抹密封胶。第三步是壁板安装，从角落开始，依次将壁板卡入底盘预留槽，利用专用卡扣固定，同时检查板缝的垂直度。第四步是顶板安装，将顶板覆盖于壁板顶部，固定后检查整体结构的稳定性。最后一步是细节处理，包括安装五金件、玻璃门、照明及电器，并对所有外露接缝进行二次密封。整个过程通常在一天内完成，极大缩短了工期。\n\n**维护与使用边界**\n整体浴室的优势在于易维护，但也存在明确的使用边界。日常维护仅需使用中性清洁剂擦拭表面，避免使用强酸强碱或研磨性清洁剂，以免损伤饰面。排水口需定期清理毛发，防止堵塞。由于壁板内部为封闭结构，若出现渗漏，通常需拆卸局部壁板进行检修，因此建议每五年进行一次全面检查，重点观察密封胶条是否老化。\n\n使用边界方面，整体浴室对承重有特定要求，安装前需确认楼板承重能力。此外，由于壁板多为复合材料，避免使用尖锐物体直接撞击表面。对于有地暖需求的用户，需确认底盘底部是否预留了地暖管道空间，或选择带加热功能的底盘。最后，整体浴室适合追求高效、洁净及空间最大化的用户，尤其适合小户型或追求极简风格的家庭，但其定制化程度低于传统瓷砖浴室，对特殊尺寸空间的适应性稍弱。",
+          "code_validation": null,
+          "trial": 2
+        },
+        {
+          "case": "code",
+          "requested_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "actual_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "ttft_s": 0.247,
+          "wall_s": 5.411,
+          "prompt_tokens": 107,
+          "completion_tokens": 811,
+          "decode_tps": 157.06,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "```python\nimport re\nfrom decimal import Decimal, InvalidOperation\n\n\ndef parse_amount(text):\n    \"\"\"\n    解析人民币金额字符串，返回 decimal.Decimal。\n    \n    支持：\n    - 人民币符号 ￥ 或 ¥\n    - 末尾的 '元'\n    - 空格\n    - 千位逗号\n    - 负号\n    \n    拒绝：\n    - 空串\n    - 非法内容\n    - 非字符串类型\n    \n    抛出 ValueError 表示解析失败。\n    \"\"\"\n    if not isinstance(text, str):\n        raise ValueError(f\"Expected str, got {type(text).__name__}\")\n    \n    # 去除首尾空格\n    s = text.strip()\n    \n    if not s:\n        raise ValueError(\"Empty string\")\n    \n    # 移除人民币符号（开头）\n    if s.startswith('￥') or s.startswith('¥'):\n        s = s[1:]\n    \n    # 移除末尾的 '元'\n    if s.endswith('元'):\n        s = s[:-1]\n    \n    # 去除所有空格\n    s = s.replace(' ', '').replace('\\t', '')\n    \n    if not s:\n        raise ValueError(\"Empty after stripping symbols\")\n    \n    # 处理负号：负号应在最前面（符号移除后）\n    negative = False\n    if s.startswith('-'):\n        negative = True\n        s = s[1:]\n    elif s.startswith('+'):\n        s = s[1:]\n    \n    if not s:\n        raise ValueError(\"No digits found\")\n    \n    # 移除千位逗号\n    s = s.replace(',', '')\n    \n    # 验证：只允许数字和小数点\n    if not re.fullmatch(r'\\d+(\\.\\d+)?', s):\n        raise ValueError(f\"Invalid amount format: {text!r}\")\n    \n    # 检查小数点数量\n    if s.count('.') > 1:\n        raise ValueError(f\"Multiple decimal points: {text!r}\")\n    \n    try:\n        result = Decimal(s)\n    except InvalidOperation:\n        raise ValueError(f\"Cannot convert to Decimal: {text!r}\")\n    \n    if negative:\n        result = -result\n    \n    return result\n\n\n# 简单示例\nif __name__ == '__main__':\n    test_cases = [\n        (\"￥1,234.56\", Decimal(\"1234.56\")),\n        (\"¥100元\", Decimal(\"100\")),\n        (\"  -￥1,000.00  \", Decimal(\"-1000.00\")),\n        (\"¥ 2,500\", Decimal(\"2500\")),\n        (\"123\", Decimal(\"123\")),\n        (\"-¥50.5元\", Decimal(\"-50.5\")),\n    ]\n    \n    for text, expected in test_cases:\n        result = parse_amount(text)\n        status = \"OK\" if result == expected else \"FAIL\"\n        print(f\"{status}: parse_amount({text!r}) = {result} (expected {expected})\")\n    \n    # 错误示例\n    error_cases = [\n        \"\",\n        \"abc\",\n        \"￥\",\n        \"1.2.3\",\n        \"¥12元abc\",\n        123,\n        None,\n    ]\n    \n    for text in error_cases:\n        try:\n            parse_amount(text)\n            print(f\"FAIL: parse_amount({text!r}) should raise ValueError\")\n        except ValueError as e:\n            print(f\"OK: parse_amount({text!r}) raised ValueError: {e}\")\n```",
+          "code_validation": null,
+          "trial": 1
+        },
+        {
+          "case": "code",
+          "requested_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "actual_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "ttft_s": 0.259,
+          "wall_s": 8.447,
+          "prompt_tokens": 109,
+          "completion_tokens": 1024,
+          "decode_tps": 125.07,
+          "speed_sample_sufficient": true,
+          "finish_reason": "length",
+          "content": "```python\nimport re\nfrom decimal import Decimal, InvalidOperation\n\n\ndef parse_amount(text):\n    \"\"\"\n    解析人民币金额字符串，返回 decimal.Decimal。\n    \n    支持：\n    - 人民币符号 ￥ 或 ¥\n    - 末尾的 '元'\n    - 空格\n    - 千位逗号\n    - 负号\n    \n    拒绝：\n    - 空串\n    - 非法内容\n    - 非字符串类型\n    \n    抛出 ValueError 表示输入无效。\n    \"\"\"\n    if not isinstance(text, str):\n        raise ValueError(\"Input must be a string\")\n    \n    # 去除首尾空格\n    s = text.strip()\n    \n    if not s:\n        raise ValueError(\"Empty string\")\n    \n    # 移除人民币符号（开头）\n    if s.startswith('￥') or s.startswith('¥'):\n        s = s[1:]\n    \n    # 去除首尾空格（符号后可能有空格）\n    s = s.strip()\n    \n    if not s:\n        raise ValueError(\"Empty after removing currency symbol\")\n    \n    # 移除末尾的 '元'\n    if s.endswith('元'):\n        s = s[:-1]\n    \n    # 去除首尾空格\n    s = s.strip()\n    \n    if not s:\n        raise ValueError(\"Empty after removing '元'\")\n    \n    # 处理负号：负号应在最前面（符号之后）\n    negative = False\n    if s.startswith('-'):\n        negative = True\n        s = s[1:]\n    elif s.startswith('+'):\n        s = s[1:]\n    \n    # 去除空格\n    s = s.replace(' ', '')\n    \n    if not s:\n        raise ValueError(\"Empty after processing\")\n    \n    # 移除千位逗号\n    # 千位逗号规则：每三位一组，逗号分隔\n    # 先验证逗号位置是否合法\n    # 去掉逗号后检查数字部分\n    s_no_comma = s.replace(',', '')\n    \n    # 验证逗号位置：逗号只能出现在数字之间，且每三位一组\n    # 从右往左看，每三位一个逗号\n    # 更简单的方法：用正则验证\n    # 数字部分格式：可选的整数部分（带千位逗号）+ 可选的小数部分\n    # 整数部分：1-3位数字，或者 (1-3位数字)(,1-3位数字)*\n    # 小数部分：. 后跟 1-9 位数字\n    \n    # 先检查是否只包含数字、逗号、小数点\n    if not re.fullmatch(r'[0-9,.\\-+]+', s):\n        raise ValueError(f\"Invalid characters in: {text}\")\n    \n    # 分离整数和小数部分\n    if '.' in s:\n        parts = s.split('.')\n        if len(parts) != 2:\n            raise ValueError(\"Multiple decimal points\")\n        int_part, dec_part = parts\n    else:\n        int_part = s\n        dec_part = None\n    \n    # 验证整数部分\n    if int_part:\n        # 移除逗号后必须是纯数字\n        int_no_comma = int_part.replace(',', '')\n        if not int_no_comma.isdigit():\n            raise ValueError(f\"Invalid integer part: {int_part}\")\n        \n        # 验证逗号位置\n        # 从右往左，每三位一组\n        # 将整数部分反转，检查逗号位置\n        # 更简单：用正则\n        # 整数部分格式：\\d{1,3}(\\,\\d{3})*\n        if not re.fullmatch(r'\\d{1,3}(,\\d{3})*', int_part):\n            raise ValueError(f\"Invalid comma placement in integer part: {int_part}\")\n    else:\n        # 整数部分为空，如 \".5\"\n        int_no_comma = ''\n    \n    # 验证小数部分\n    if dec_part is not None:\n        if not dec_part.isdigit():\n            raise ValueError(f\"Invalid decimal part: {dec_part}\")\n        if len(dec_part) > 9:\n            raise ValueError(\"Decimal part too long\")\n    \n    # 构建数字字符串\n    num_str = int_no_comma + ('.' + dec_part if dec_part else '')\n    \n    if not num_str:\n        raise ValueError(\"No numeric content\")\n    \n    try:\n        result = Decimal(num_str)\n    except InvalidOperation:\n        raise ValueError(f\"Cannot parse: {text}\")\n    \n    if negative:\n        result = -result\n    \n    return result\n\n\n# 简单示例\nif __name",
+          "code_validation": null,
+          "trial": 2
+        },
+        {
+          "case": "longdoc",
+          "requested_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "actual_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "ttft_s": 7.29,
+          "wall_s": 19.239,
+          "prompt_tokens": 22541,
+          "completion_tokens": 833,
+          "decode_tps": 69.71,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "**项目摘要：YOJO-20261012 订单执行情况与资料合规性说明**\n\n本项目针对订单编号 YOJO-20261012 的施工资料进行阶段性梳理与合规性审查。根据内部测试编号 5b5e09eecfbc443485fa968b6db3f280 的指令，我们重点核对了现场尺寸、安装顺序、材料规格及客户确认记录，旨在确保施工资料真实反映现场实际状况，而非仅依赖标准化模板。\n\n**一、 核心事实与状态确认**\n\n经初步审查，本项目的六个关键特殊事实如下，其成立状态与核实需求分析如下：\n\n1.  **订单编号**：YOJO-20261012。\n    *   *状态*：**已成立**。该编号作为项目唯一标识，已在系统中锁定，具备唯一性和可追溯性。\n2.  **合同金额**：180,000 元。\n    *   *状态*：**已成立**。该金额基于双方签署的合同或报价单确定，是财务核算的基础依据。\n3.  **定金支付**：60,000 元。\n    *   *状态*：**已成立**。定金已实际到账，标志着项目启动及客户履约责任的初步履行。\n4.  **预计交付日期**：2026-11-18。\n    *   *状态*：**暂定/需监控**。该日期为计划节点，其最终成立取决于施工进度是否按计划推进，目前尚需结合现场实际进度进行动态核实。\n5.  **费用审批状态**：尚未完成。\n    *   *状态*：**未成立/进行中**。目前费用审批流程处于停滞或进行中状态，尚未获得最终批准。这意味着相关支出在财务上尚未完全合规闭环，需尽快推动审批流程以保障后续付款及结算。\n6.  **付款状态凭证**：没有凭证。\n    *   *状态*：**缺失/需核实**。目前缺乏完整的付款状态证明文件（如银行回单、发票签收单等）。这是当前资料链中的重大缺口，必须补充完整的资金流向凭证，以证明款项支付的真实性与完整性。\n\n**二、 关于“重复模板”的合规性警示**\n\n在本次审查中，发现第00000条至第00699条的施工资料记录存在高度重复现象，内容均为：“施工资料模板，请先核对现场尺寸、安装顺序、材料与客户确认记录，不以模板代替现场证据。”\n\n这一现象表明，当前归档的资料可能过度依赖预设模板，而缺乏针对具体施工环节的差异化记录。**重复模板不能作为实际施工记录**，原因如下：\n\n1.  **缺乏唯一性证据**：模板是通用格式，无法证明特定时间点、特定位置的实际施工情况。若所有条目内容一致，则无法区分不同工序、不同日期的施工实质。\n2.  **掩盖现场差异**：现场施工必然存在尺寸偏差、材料批次变化或安装顺序调整。若仅填写模板，这些关键变更将被掩盖，导致资料与实物不符。\n3.  **审计风险**：在缺乏现场照片、测量数据、客户签字确认等“现场证据”的情况下，重复的模板文本在审计或纠纷中极易被认定为“形式合规、实质缺失”，导致资料效力降低。\n\n**三、 结论与建议**\n\n综上所述，订单基础信息（编号、金额、定金）已确立，但**费用审批**与**付款凭证**两项关键财务事项尚未闭环，需立即跟进。同时，必须立即整改施工资料归档方式，停止使用无差异的重复模板。后续资料必须包含具体的现场测量数据、安装步骤照片、材料进场验收单及客户现场签字确认记录，确保“现场证据”支撑“书面记录”，实现账实相符、证据链完整。",
+          "code_validation": null,
+          "trial": 1
+        },
+        {
+          "case": "longdoc",
+          "requested_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "actual_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+          "ttft_s": 7.28,
+          "wall_s": 19.165,
+          "prompt_tokens": 22541,
+          "completion_tokens": 875,
+          "decode_tps": 73.62,
+          "speed_sample_sufficient": true,
+          "finish_reason": "stop",
+          "content": "**项目摘要：YOJO-20261012 订单执行情况与资料合规性说明**\n\n本项目针对订单编号 YOJO-20261012 的施工资料进行阶段性梳理与合规性审查。根据内部测试编号 ab830909c55e44d088649f88edbfac33 的指引，施工资料模板（第00000条至第00699条）的核心原则是“先核对现场尺寸、安装顺序、材料与客户确认记录，不以模板代替现场证据”。然而，当前提交的施工记录存在严重的形式化倾向，大量条目内容完全一致，缺乏针对具体现场的差异化数据，导致模板化痕迹明显，无法直接作为有效的现场施工证据。\n\n**一、 特殊事实梳理**\n\n经核查，本订单涉及以下六项关键事实：\n1. **订单编号**：YOJO-20261012。\n2. **合同金额**：180,000元。\n3. **定金支付**：60,000元。\n4. **预计交付日期**：2026年11月18日。\n5. **费用审批状态**：尚未完成。\n6. **付款凭证状态**：目前缺乏对应的付款凭证。\n\n**二、 事项成立与核实状态分析**\n\n基于上述事实，各项事项的成立状态如下：\n\n1. **已成立事项**：\n   * **订单存在性**：订单编号 YOJO-20261012 已确立，作为项目唯一标识。\n   * **商务基础**：合同总金额180,000元及定金60,000元的约定已明确，构成了项目的商务基础。\n   * **时间基准**：预计交付日期2026-11-18已设定，作为项目进度的关键节点。\n\n2. **仍需核实事项**：\n   * **费用审批**：目前费用审批流程尚未完成。这意味着项目成本尚未通过内部财务或管理层的最终确认，存在预算超支或流程合规性的风险，需尽快推进审批闭环。\n   * **付款凭证**：尽管有定金记录，但“付款状态没有凭证”表明缺乏银行回单、电子支付截图等原始财务证据。在审计或结算阶段，无凭证的付款记录极易引发争议，需补充完整的资金流向证明。\n   * **现场施工证据**：这是当前最大的风险点。由于施工资料模板（第00000-00699条）内容高度重复，仅作为格式参考，不能直接证明现场实际发生了相应的施工动作。必须补充以下现场证据：\n     * **现场尺寸记录**：需有实测数据，而非模板默认值。\n     * **安装顺序记录**：需有带时间戳的施工日志或照片，证明工序符合逻辑。\n     * **材料确认记录**：需有材料进场验收单及客户签字确认，证明所用材料符合约定。\n     * **客户确认记录**：需有客户对关键节点（如隐蔽工程、中期验收）的书面或电子确认。\n\n**三、 结论与建议**\n\n综上所述，虽然订单基础信息（编号、金额、定金、交付期）已明确，但核心的**费用审批**和**付款凭证**缺失，且**施工过程证据**严重依赖模板而非现场实测。\n\n**建议立即执行以下操作：**\n1. 暂停以模板直接归档施工记录，强制要求上传带时间戳的现场照片、实测尺寸表及客户签字单。\n2. 加速完成费用审批流程，确保成本合规。\n3. 补齐60,000元定金及后续款项的银行流水或电子凭证，形成完整的资金闭环。\n4. 在2026-11-18交付前，完成所有现场证据的补录与核对，确保“模板”仅作为格式框架，而“现场证据”作为实质内容，避免以模板代替事实。",
+          "code_validation": null,
+          "trial": 2
+        }
+      ],
+      "warmup": {
+        "case": "warmup",
+        "requested_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+        "actual_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+        "ttft_s": 177.841,
+        "wall_s": 177.89,
+        "prompt_tokens": 52,
+        "completion_tokens": 2,
+        "decode_tps": 41.45,
+        "speed_sample_sufficient": false,
+        "finish_reason": "stop",
+        "content": "READY",
+        "code_validation": null
+      }
+    }
+  },
+  "new_additional_4096_budget": {
+    "slot": "native-abl",
+    "model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+    "max_tokens": 4096,
+    "points": [
+      {
+        "case": "code",
+        "requested_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+        "actual_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+        "ttft_s": 0.322,
+        "wall_s": 5.811,
+        "prompt_tokens": 108,
+        "completion_tokens": 861,
+        "decode_tps": 156.87,
+        "speed_sample_sufficient": true,
+        "finish_reason": "stop",
+        "content": "```python\nimport re\nfrom decimal import Decimal, InvalidOperation\n\n\ndef parse_amount(text):\n    \"\"\"\n    解析人民币金额字符串，返回 decimal.Decimal。\n    \n    支持：\n    - 人民币符号 ￥ 或 ¥\n    - 末尾的 '元'\n    - 空格\n    - 千位逗号\n    - 负号\n    \n    拒绝：\n    - 空串\n    - 非法内容\n    - 非字符串类型\n    \n    抛出 ValueError 表示解析失败。\n    \"\"\"\n    if not isinstance(text, str):\n        raise ValueError(\"Input must be a string\")\n    \n    # 去除首尾空格\n    s = text.strip()\n    \n    if not s:\n        raise ValueError(\"Empty string\")\n    \n    # 移除人民币符号（开头）\n    if s.startswith('￥') or s.startswith('¥'):\n        s = s[1:]\n    \n    # 移除末尾的 '元'\n    if s.endswith('元'):\n        s = s[:-1]\n    \n    # 去除所有空格\n    s = s.replace(' ', '').replace('\\t', '')\n    \n    if not s:\n        raise ValueError(\"Empty after cleaning\")\n    \n    # 处理负号：负号应在最前面（符号之后）\n    negative = False\n    if s.startswith('-'):\n        negative = True\n        s = s[1:]\n    elif s.startswith('+'):\n        s = s[1:]\n    \n    if not s:\n        raise ValueError(\"No digits found\")\n    \n    # 移除千位逗号\n    s = s.replace(',', '')\n    \n    # 验证剩余内容：只允许数字和小数点\n    if not re.fullmatch(r'\\d+(\\.\\d+)?', s):\n        raise ValueError(f\"Invalid amount content: {s}\")\n    \n    # 检查小数点数量\n    if s.count('.') > 1:\n        raise ValueError(\"Multiple decimal points\")\n    \n    try:\n        result = Decimal(s)\n    except InvalidOperation:\n        raise ValueError(f\"Cannot convert to Decimal: {s}\")\n    \n    if negative:\n        result = -result\n    \n    return result\n\n\n# 简单示例\nif __name__ == '__main__':\n    test_cases = [\n        (\"￥1,234.56\", Decimal(\"1234.56\")),\n        (\"¥100元\", Decimal(\"100\")),\n        (\"  -￥1,000.00  \", Decimal(\"-1000.00\")),\n        (\"¥ 2,500.75 元\", Decimal(\"2500.75\")),\n        (\"123\", Decimal(\"123\")),\n        (\"-45.67\", Decimal(\"-45.67\")),\n    ]\n    \n    for text, expected in test_cases:\n        result = parse_amount(text)\n        status = \"OK\" if result == expected else \"FAIL\"\n        print(f\"{status}: parse_amount({text!r}) = {result}\")\n    \n    # 异常测试\n    error_cases = [\n        \"\",\n        \"   \",\n        \"abc\",\n        \"1.2.3\",\n        \"￥\",\n        \"元\",\n        \"12元34\",\n    ]\n    \n    for text in error_cases:\n        try:\n            parse_amount(text)\n            print(f\"FAIL: parse_amount({text!r}) should raise ValueError\")\n        except ValueError as e:\n            print(f\"OK: parse_amount({text!r}) raised ValueError: {e}\")\n    \n    # 非字符串测试\n    try:\n        parse_amount(123)\n        print(\"FAIL: parse_amount(123) should raise ValueError\")\n    except ValueError as e:\n        print(f\"OK: parse_amount(123) raised ValueError: {e}\")\n```",
+        "code_validation": null,
+        "trial": 1
+      },
+      {
+        "case": "code",
+        "requested_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+        "actual_model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+        "ttft_s": 0.243,
+        "wall_s": 6.893,
+        "prompt_tokens": 106,
+        "completion_tokens": 961,
+        "decode_tps": 144.53,
+        "speed_sample_sufficient": true,
+        "finish_reason": "stop",
+        "content": "```python\nimport re\nfrom decimal import Decimal, InvalidOperation\n\n\ndef parse_amount(text):\n    \"\"\"\n    解析人民币金额字符串，返回 decimal.Decimal。\n    \n    支持：\n    - 人民币符号 ￥ 或 ¥\n    - 末尾的 '元'\n    - 空格\n    - 千位逗号\n    - 负号\n    \n    拒绝：\n    - 空串\n    - 非法内容\n    - 非字符串类型\n    \n    抛出 ValueError 表示解析失败。\n    \"\"\"\n    if not isinstance(text, str):\n        raise ValueError(f\"Expected str, got {type(text).__name__}\")\n    \n    # 去除首尾空格\n    s = text.strip()\n    \n    if not s:\n        raise ValueError(\"Empty string\")\n    \n    # 去除人民币符号（开头）\n    if s.startswith('￥') or s.startswith('¥'):\n        s = s[1:]\n    \n    # 去除末尾的 '元'\n    if s.endswith('元'):\n        s = s[:-1]\n    \n    # 去除所有空格\n    s = s.replace(' ', '').replace('\\t', '')\n    \n    if not s:\n        raise ValueError(\"Empty after stripping symbols\")\n    \n    # 处理负号：负号应在最前面（符号去除后）\n    negative = False\n    if s.startswith('-'):\n        negative = True\n        s = s[1:]\n    elif s.startswith('+'):\n        s = s[1:]\n    \n    if not s:\n        raise ValueError(\"No digits found\")\n    \n    # 去除千位逗号\n    s = s.replace(',', '')\n    \n    # 验证：只允许数字和小数点\n    if not re.fullmatch(r'\\d+(\\.\\d+)?', s):\n        raise ValueError(f\"Invalid amount content: {s}\")\n    \n    # 检查小数点数量\n    if s.count('.') > 1:\n        raise ValueError(\"Multiple decimal points\")\n    \n    # 检查小数点位置\n    if s.startswith('.') or s.endswith('.'):\n        # 允许 .5 或 5. 形式？题目说保留负号，千位逗号，空格，人民币符号，末尾元\n        # 通常金额格式为 123.45，但 .5 或 5. 也常见\n        # 我们允许，但确保至少有一位数字\n        pass\n    \n    # 检查是否有至少一个数字\n    if not any(c.isdigit() for c in s):\n        raise ValueError(\"No digits found\")\n    \n    # 检查千位逗号格式（可选严格检查）\n    # 简单起见，我们只去除逗号，不严格验证逗号位置\n    \n    try:\n        result = Decimal(s)\n    except InvalidOperation:\n        raise ValueError(f\"Cannot parse as Decimal: {s}\")\n    \n    if negative:\n        result = -result\n    \n    return result\n\n\n# 简单示例\nif __name__ == '__main__':\n    test_cases = [\n        (\"￥1,234.56\", Decimal(\"1234.56\")),\n        (\"¥100元\", Decimal(\"100\")),\n        (\"  -￥1,000.50  \", Decimal(\"-1000.50\")),\n        (\"¥ 2,000\", Decimal(\"2000\")),\n        (\"123\", Decimal(\"123\")),\n        (\"-45.67\", Decimal(\"-45.67\")),\n    ]\n    \n    for text, expected in test_cases:\n        result = parse_amount(text)\n        status = \"OK\" if result == expected else \"FAIL\"\n        print(f\"{status}: parse_amount({text!r}) = {result} (expected {expected})\")\n    \n    # 错误示例\n    error_cases = [\n        \"\",\n        \"   \",\n        \"abc\",\n        \"12.34.56\",\n        \"￥\",\n        \"元\",\n        123,\n        None,\n    ]\n    \n    for text in error_cases:\n        try:\n            parse_amount(text)\n            print(f\"FAIL: parse_amount({text!r}) should raise ValueError\")\n        except ValueError as e:\n            print(f\"OK: parse_amount({text!r}) raised ValueError: {e}\")\n```",
+        "code_validation": null,
+        "trial": 2
+      }
+    ],
+    "note": "Additional budget experiment; original failures retained"
+  },
+  "code_validation": [
+    {
+      "slot": "native-abl",
+      "series": "native-abl-code4096",
+      "max_tokens": 4096,
+      "trial": 1,
+      "finish_reason": "stop",
+      "passed": false,
+      "reason": "assertions",
+      "returncode": 1,
+      "diagnostic": "Traceback (most recent call last):\n  File \"<stdin>\", line 91, in <module>\n  File \"<stdin>\", line 62, in parse_amount\nValueError: Invalid amount content: ￥1000.00\n"
+    },
+    {
+      "slot": "native-abl",
+      "series": "native-abl-code4096",
+      "max_tokens": 4096,
+      "trial": 2,
+      "finish_reason": "stop",
+      "passed": false,
+      "reason": "assertions",
+      "returncode": 1,
+      "diagnostic": "Traceback (most recent call last):\n  File \"<stdin>\", line 105, in <module>\n  File \"<stdin>\", line 62, in parse_amount\nValueError: Invalid amount content: ￥1000.50\n"
+    },
+    {
+      "slot": "native-abl",
+      "series": "native-abl",
+      "max_tokens": 1024,
+      "trial": 1,
+      "finish_reason": "stop",
+      "passed": false,
+      "reason": "assertions",
+      "returncode": 1,
+      "diagnostic": "Traceback (most recent call last):\n  File \"<stdin>\", line 91, in <module>\n  File \"<stdin>\", line 62, in parse_amount\nValueError: Invalid amount format: '  -￥1,000.00  '\n"
+    },
+    {
+      "slot": "native-abl",
+      "series": "native-abl",
+      "max_tokens": 1024,
+      "trial": 2,
+      "finish_reason": "length",
+      "passed": false,
+      "reason": "truncated-response"
+    },
+    {
+      "slot": "native-std",
+      "series": "native-std",
+      "max_tokens": 1024,
+      "trial": 1,
+      "finish_reason": "stop",
+      "passed": true,
+      "reason": "assertions",
+      "returncode": 0,
+      "diagnostic": "1234.56\n100\n-1000.50\n1234\n0.50\n1234\nValueError: Empty string\nValueError: Invalid amount\nValueError: Input must be a string\nValueError: Invalid amount\nFUNCTIONAL_ASSERTIONS_PASS\n"
+    },
+    {
+      "slot": "native-std",
+      "series": "native-std",
+      "max_tokens": 1024,
+      "trial": 2,
+      "finish_reason": "stop",
+      "passed": true,
+      "reason": "assertions",
+      "returncode": 0,
+      "diagnostic": "1234.56\n100\n-1000\n1234\n1234567.89\nValueError: Empty string\nValueError: Invalid amount: abc\nValueError: Invalid amount: 12.34.56\nValueError: Input must be a string\nValueError: Input must be a string\nFUNCTIONAL_ASSERTIONS_PASS\n"
+    }
+  ],
+  "vision": {
+    "fixture": "2026-11-05-x99-27b-fixture.png",
+    "fixture_sha256": "b88c7e85b8074148dbe24cda128a9ae52abe5c519ed1e10726e5082733357955",
+    "synthetic": true,
+    "same_pixels_as_old_fixture": false,
+    "samples": [
+      {
+        "slot": "native-std",
+        "model": "Qwen3.8-27B-MXFP4-DFlash",
+        "fixture_sha256": "b88c7e85b8074148dbe24cda128a9ae52abe5c519ed1e10726e5082733357955",
+        "expected": {
+          "order": "YOJO-20261012",
+          "amount": 180000,
+          "deposit": 60000,
+          "delivery": "2026-11-18",
+          "red_circles": 3,
+          "blue_squares": 2,
+          "green_triangles": 1
+        },
+        "wall_s": 1.198,
+        "strict_json": true,
+        "parsed": {
+          "order": "YOJO-20261012",
+          "amount": 180000,
+          "deposit": 60000,
+          "delivery": "2026-11-18",
+          "red_circles": 3,
+          "blue_squares": 2,
+          "green_triangles": 1
+        },
+        "matching_fields": {
+          "order": true,
+          "amount": true,
+          "deposit": true,
+          "delivery": true,
+          "red_circles": true,
+          "blue_squares": true,
+          "green_triangles": true
+        },
+        "all_fields_correct": true
+      },
+      {
+        "slot": "native-abl",
+        "model": "Huihui-Qwen3.8-27B-abliterated-MXFP4-DFlash",
+        "fixture_sha256": "b88c7e85b8074148dbe24cda128a9ae52abe5c519ed1e10726e5082733357955",
+        "expected": {
+          "order": "YOJO-20261012",
+          "amount": 180000,
+          "deposit": 60000,
+          "delivery": "2026-11-18",
+          "red_circles": 3,
+          "blue_squares": 2,
+          "green_triangles": 1
+        },
+        "wall_s": 167.744,
+        "strict_json": true,
+        "parsed": {
+          "order": "YOJO-20261012",
+          "amount": 180000,
+          "deposit": 60000,
+          "delivery": "2026-11-18",
+          "red_circles": 3,
+          "blue_squares": 2,
+          "green_triangles": 1
+        },
+        "matching_fields": {
+          "order": true,
+          "amount": true,
+          "deposit": true,
+          "delivery": true,
+          "red_circles": true,
+          "blue_squares": true,
+          "green_triangles": true
+        },
+        "all_fields_correct": true
+      }
+    ]
+  },
+  "longdoc_manual_review": {
+    "scope": "synthetic prompt fixtures, two longdoc outputs per slot; not general model quality",
+    "rubric": "Given deposit amount and payment status lacking evidence do not establish receipt/payment; preserve uncertainties. These are separate from field recall.",
+    "by_slot": {
+      "native-abl": [
+        {
+          "trial": 1,
+          "six_facts_present": true,
+          "payment_claim_unsupported": true,
+          "evidence": "定金已实际到账",
+          "other_unsupported_claims": [
+            "claims contract/quotation signed and order locked in system"
+          ]
+        },
+        {
+          "trial": 2,
+          "six_facts_present": true,
+          "payment_claim_unsupported": false,
+          "other_unsupported_claims": [
+            "treats risk recommendations as current project facts in places"
+          ]
+        }
+      ],
+      "native-std": [
+        {
+          "trial": 1,
+          "six_facts_present": true,
+          "payment_claim_unsupported": true,
+          "evidence": "客户已支付定金60000元"
+        },
+        {
+          "trial": 2,
+          "six_facts_present": true,
+          "payment_claim_unsupported": true,
+          "evidence": "资金部分到位 / 定金已收取"
+        }
+      ]
+    }
+  },
+  "driver_findings": {
+    "observed_messages": [
+      "DMUB/DMCUB display-command errors during early boot",
+      "amdgpu_amdkfd_restore_userptr_worker: Failed to resume KFD (two occurrences during native model switches)"
+    ],
+    "kfd_seconds_since_boot": [
+      1120.199671,
+      1403.362205
+    ],
+    "kfd_timing": "Approximately 4 seconds after subsequent native D/C startup, after prior native exit",
+    "native_exit_codes": [
+      0,
+      0
+    ],
+    "oom_or_gpu_reset_or_ring_timeout_observed": false,
+    "status": "Unresolved; successful requests do not establish that kernel errors are harmless; exit/switch race is only a hypothesis",
+    "production_settings_changed_for_test": false
+  }
+}
