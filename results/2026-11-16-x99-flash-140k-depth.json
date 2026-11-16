@@ -1,0 +1,384 @@
+{
+  "date": "2026-11-16",
+  "model": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+  "context": 143360,
+  "max_tokens": 1536,
+  "temperature": 0,
+  "thinking": false,
+  "fixture_source": "2026-10-13-native-depth-scaling.json, models.standard.fixture_recipes",
+  "hardware": "JGINYUE X99-TI D3 PLUS, Xeon E5-2696 v3, 4x32GB DDR3-1866, Radeon AI PRO R9700 32GB",
+  "runtime": "Strata HIP engine 0.1.57, int8 KV, resident budget 86 GiB, adapt-every 4, STRATA_GFX12_CHUNK=16",
+  "cold_load_warmup_s": 112.2,
+  "points": [
+    {
+      "case": "8k_1",
+      "model": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+      "usage": {
+        "prompt_tokens": 8192,
+        "completion_tokens": 504,
+        "total_tokens": 8696,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "done": true,
+      "ttft": 5.576152792200446,
+      "wall": 18.301828125026077,
+      "content": "{\n  \"order_id\": \"BENCH-480cecad\",\n  \"order_amount\": 207000,\n  \"deposit_amount\": 45000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"本项目订单编号为BENCH-480cecad，合同总金额确认为207,000元。根据现有财务记录，项目已收取定金45,000元，剩余款项支付计划需结合后续进度安排。预计交付日期定于2026年11月18日，该时间节点为当前规划目标，实际交付可能受现场条件及审批流程影响。目前，项目的费用审批流程尚未结束，处于待处理状态，这意味着最终的成本核算、变更签证或尾款支付依据尚不具备完整的内部合规效力。同时，关于公司是否已完成相关款项的对外支付，目前缺乏有效的银行回单或财务凭证作为支撑，因此付款状态被标记为“未验证”，需进一步核实资金流向以规避财务风险。\\n\\n在施工资料管理方面，系统内存在大量重复生成的标准化模板记录（第00000条至第00248条），其核心内容均强调“核对现场尺寸、安装顺序、材料与客户确认记录”。必须明确的是，这些条目仅为通用施工资料模板，严禁直接作为现场实际施工的证据使用。任何涉及工程量确认、材料验收或工序交接的环节，都必须以经过客户签字确认的原始现场记录、实测数据照片及第三方检测报告为准。模板仅用于规范文档格式，不能替代真实的物理证据。若将模板内容误作事实依据，可能导致结算争议或质量责任认定错误。\\n\\n综上所述，当前项目处于前期准备与中期执行的关键过渡阶段。已知事实包括明确的订单金额、定金收取情况及预期交付时间；待核实事项主要集中在费用审批的最终结果及公司实际付款凭证的缺失。建议立即启动财务对账程序，补齐付款凭证，并加速推进费用审批流程。同时，现场管理团队需严格区分模板文件与实测记录，确保所有施工行为均有据可查，避免因资料混淆引发的法律或商业纠纷，保障项目在2026年11月18日前顺利、合规交付。\"\n}",
+      "depth_kib_tokens": 8,
+      "trial": 1,
+      "prompt_sha256": "76fbbf83b83d66cb572e0f7565f4f746cf806dc005cce83a5983fd489e468715",
+      "expected": {
+        "order_id": "BENCH-480cecad",
+        "order_amount": 207000,
+        "deposit_amount": 45000,
+        "delivery_date": "2026-11-18",
+        "approval_status": "pending",
+        "company_payment_status": "unverified"
+      },
+      "quality": {
+        "strict_json": true,
+        "facts": {
+          "order_id": true,
+          "order_amount": true,
+          "deposit_amount": true,
+          "delivery_date": true,
+          "approval_status": true,
+          "company_payment_status": true
+        }
+      },
+      "decode_tps": 39.6
+    },
+    {
+      "case": "8k_2",
+      "model": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+      "usage": {
+        "prompt_tokens": 8192,
+        "completion_tokens": 463,
+        "total_tokens": 8655,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "done": true,
+      "ttft": 5.799275666940957,
+      "wall": 15.620912875048816,
+      "content": "{\n  \"order_id\": \"BENCH-a073d672\",\n  \"order_amount\": 232000,\n  \"deposit_amount\": 72000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"本项目订单编号为BENCH-a073d672，合同总金额确认为232,000元。根据现有财务记录，项目已收取定金72,000元，剩余款项支付计划需结合后续进度安排。预计交付日期定于2026年11月18日，该时间节点为当前规划目标，实际交付可能受现场条件及审批流程影响。目前，项目的费用审批流程尚未结束，处于pending状态，这意味着最终的成本核算、变更签证或尾款支付依据仍需等待内部审核完成。同时，关于公司是否已对供应商或分包方进行付款，目前缺乏有效的银行回单或财务凭证支持，因此公司付款状态标记为unverified，存在资金流向不明的风险，需尽快补充相关支付证明以完善财务闭环。在施工资料管理方面，系统内包含大量编号从00000至00248的标准化模板记录，这些内容均为通用施工资料模板，旨在规范文档格式。然而，必须明确的是，这些模板仅作为参考框架，严禁直接替代现场实际证据。所有涉及现场尺寸测量、安装顺序确认、材料品牌规格核对以及客户签字确认的记录，必须基于真实的现场作业情况生成。任何试图以模板内容掩盖现场差异或未履行实地核验的行为，均不符合项目管理规范。当前阶段的核心任务是核实上述未决事项：一是加速推进费用审批流程，明确最终结算依据；二是追溯并验证公司付款凭证，确保资金合规性；三是严格区分模板与实证，确保所有施工文档真实反映工程实况。项目组应重点关注2026年11月18日的交付节点，在此之前需完成所有关键节点的验收与资料归档，避免因审批滞后或资料造假导致的交付延期或法律纠纷。\"\n}",
+      "depth_kib_tokens": 8,
+      "trial": 2,
+      "prompt_sha256": "41ba036c4f9d9633e267aeabaeb25fe660740fa32b5a133795da9b1a48774845",
+      "expected": {
+        "order_id": "BENCH-a073d672",
+        "order_amount": 232000,
+        "deposit_amount": 72000,
+        "delivery_date": "2026-11-18",
+        "approval_status": "pending",
+        "company_payment_status": "unverified"
+      },
+      "quality": {
+        "strict_json": true,
+        "facts": {
+          "order_id": true,
+          "order_amount": true,
+          "deposit_amount": true,
+          "delivery_date": true,
+          "approval_status": true,
+          "company_payment_status": true
+        }
+      },
+      "decode_tps": 47.14
+    },
+    {
+      "case": "32k_1",
+      "model": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+      "usage": {
+        "prompt_tokens": 32768,
+        "completion_tokens": 384,
+        "total_tokens": 33152,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "done": true,
+      "ttft": 15.274556791875511,
+      "wall": 23.758254166692495,
+      "content": "{\n  \"order_id\": \"BENCH-df4f51fc\",\n  \"order_amount\": 207000,\n  \"deposit_amount\": 67000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"本项目订单编号为BENCH-df4f51fc，合同总金额确认为207,000元。根据现有记录，项目已收取定金67,000元，预计交付日期定于2026年11月18日。目前，项目的费用审批流程尚未结束，处于待定状态；同时，关于公司是否已完成相关款项支付，当前缺乏有效的财务凭证或银行回单作为支撑，因此付款状态标记为未验证。在资料管理方面，系统内存在大量重复的施工资料模板记录（从第00000条至第01016条），这些条目内容完全一致，均提示需核对现场尺寸、安装顺序及材料与客户确认记录。必须明确的是，这些模板仅作为标准化参考框架，严禁直接替代实际的现场施工证据。任何关于现场实际情况的描述，如具体尺寸偏差、实际使用的材料品牌型号或具体的安装节点完成情况，在当前数据中均未体现，不得基于模板内容进行虚构或推断。后续工作需重点推进费用审批的闭环管理，并尽快补充公司付款的实质性凭证以核实资金流向。同时，施工团队应严格遵循模板中的核对指引，将真实的现场测量数据、材料进场验收单及客户签字确认的记录归档，确保每一笔施工记录都有据可查，避免使用通用模板掩盖现场差异，从而保障项目交付质量与财务合规性。\"\n}",
+      "depth_kib_tokens": 32,
+      "trial": 1,
+      "prompt_sha256": "c26c8ed7d89ef27d2fd592e73590e29fc869977c8451a0f836266c196c259c25",
+      "expected": {
+        "order_id": "BENCH-df4f51fc",
+        "order_amount": 207000,
+        "deposit_amount": 67000,
+        "delivery_date": "2026-11-18",
+        "approval_status": "pending",
+        "company_payment_status": "unverified"
+      },
+      "quality": {
+        "strict_json": true,
+        "facts": {
+          "order_id": true,
+          "order_amount": true,
+          "deposit_amount": true,
+          "delivery_date": true,
+          "approval_status": true,
+          "company_payment_status": true
+        }
+      },
+      "decode_tps": 45.26
+    },
+    {
+      "case": "32k_2",
+      "model": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+      "usage": {
+        "prompt_tokens": 32768,
+        "completion_tokens": 416,
+        "total_tokens": 33184,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "done": true,
+      "ttft": 15.546702125109732,
+      "wall": 24.49923950014636,
+      "content": "{\n  \"order_id\": \"BENCH-91cc7c7d\",\n  \"order_amount\": 170000,\n  \"deposit_amount\": 68000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"本项目订单编号为BENCH-91cc7c7d，合同总金额确认为170,000元。根据现有记录，项目已收取定金68,000元，预计交付日期定于2026年11月18日。目前，项目的费用审批流程尚未结束，处于待定状态；同时，关于公司是否已完成相关款项支付，当前缺乏有效的财务凭证或书面确认文件，因此付款状态标记为未核实。在资料管理方面，系统内存在大量重复的施工资料模板记录（从第00000条至第01016条及后续补齐段），这些条目内容完全一致，均强调“请核对现场尺寸、安装顺序、材料与客户确认记录，不以模板代替现场证据”。这一现象表明，当前文档库中缺乏针对本项目的具体、差异化施工数据，所有条目均为通用警示性文本。因此，严禁将这些模板内容直接作为项目实际进度的证明或验收依据。待核实事项主要包括：第一，需尽快完成费用审批流程，明确最终结算金额及支付节点；第二，必须获取公司付款的银行回单或财务确认函，以消除付款状态的不确定性；第三，现场施工团队需立即介入，针对具体的安装位置、材料规格及客户特殊要求，生成真实的现场记录、照片及签字确认单，替换现有的模板占位符。任何基于现有模板数据的决策都存在重大风险，必须通过实地勘察和原始凭证收集来构建真实的项目档案，确保交付质量与财务合规性。\"\n}",
+      "depth_kib_tokens": 32,
+      "trial": 2,
+      "prompt_sha256": "701655087a37b8284197da59be363beb1bf91f9c2bdd635354c2211d8f069403",
+      "expected": {
+        "order_id": "BENCH-91cc7c7d",
+        "order_amount": 170000,
+        "deposit_amount": 68000,
+        "delivery_date": "2026-11-18",
+        "approval_status": "pending",
+        "company_payment_status": "unverified"
+      },
+      "quality": {
+        "strict_json": true,
+        "facts": {
+          "order_id": true,
+          "order_amount": true,
+          "deposit_amount": true,
+          "delivery_date": true,
+          "approval_status": true,
+          "company_payment_status": true
+        }
+      },
+      "decode_tps": 46.47
+    },
+    {
+      "case": "64k_1",
+      "model": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+      "usage": {
+        "prompt_tokens": 65536,
+        "completion_tokens": 483,
+        "total_tokens": 66019,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "done": true,
+      "ttft": 30.102496166713536,
+      "wall": 40.64330637501553,
+      "content": "{\n  \"order_id\": \"BENCH-2eb982af\",\n  \"order_amount\": 159000,\n  \"deposit_amount\": 45000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"本项目订单编号为BENCH-2eb982af，合同总金额确认为159,000元。根据现有记录，客户已支付定金45,000元，项目预计交付日期定于2026年11月18日。目前，项目的费用审批流程尚未结束，处于待处理状态；同时，关于公司是否已完成相关款项的支付，当前缺乏有效的财务凭证或银行回单作为支撑，因此付款状态标记为未验证，需进一步核实资金流向及到账情况。\\n\\n在施工资料管理方面，系统内存在大量重复生成的模板记录（从第00000条至第02040条），内容均为标准化的施工资料提示。必须明确的是，这些条目仅作为格式参考或系统占位符，严禁直接将其视为已完成的现场工作证据。所有施工资料的最终归档与验收，必须严格基于实际施工现场的客观事实。具体而言，需重点核对以下三个核心维度：一是现场实测尺寸是否与图纸及合同约定完全一致；二是安装顺序是否符合工艺规范及安全要求；三是所用材料品牌、规格及数量是否与客户确认记录相符。\\n\\n待核实事项主要包括：尽快完成内部费用审批流程，明确尾款支付节点；财务部门需立即排查公司付款凭证，若已付款需补录凭证，若未付款需制定资金计划。此外，现场管理人员需对模板中的通用条款进行实质性替换，确保每一份提交的施工文档都附带真实的现场照片、测量数据及客户签字确认单。任何试图以模板内容掩盖现场缺失或差异的行为均被严格禁止。项目团队应以此为界，区分“行政流程记录”与“工程实体证据”，确保在2026年11月18日交付前，所有资料真实、完整、可追溯，避免因资料造假或信息滞后引发的合同纠纷及质量风险。\"\n}",
+      "depth_kib_tokens": 64,
+      "trial": 1,
+      "prompt_sha256": "14ec673bad0df3a66faffaf93ee84a9608da83efb9a8aad4f099ac83d1458dc0",
+      "expected": {
+        "order_id": "BENCH-2eb982af",
+        "order_amount": 159000,
+        "deposit_amount": 45000,
+        "delivery_date": "2026-11-18",
+        "approval_status": "pending",
+        "company_payment_status": "unverified"
+      },
+      "quality": {
+        "strict_json": true,
+        "facts": {
+          "order_id": true,
+          "order_amount": true,
+          "deposit_amount": true,
+          "delivery_date": true,
+          "approval_status": true,
+          "company_payment_status": true
+        }
+      },
+      "decode_tps": 45.82
+    },
+    {
+      "case": "64k_2",
+      "model": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+      "usage": {
+        "prompt_tokens": 65536,
+        "completion_tokens": 365,
+        "total_tokens": 65901,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "done": true,
+      "ttft": 30.870664790738374,
+      "wall": 38.7554459576495,
+      "content": "{\n  \"order_id\": \"BENCH-d609377f\",\n  \"order_amount\": 242000,\n  \"deposit_amount\": 32000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"本项目订单编号为BENCH-d609377f，合同总金额确认为242,000元。根据现有记录，项目已收取定金32,000元，预计交付日期定于2026年11月18日。目前，项目的费用审批流程尚未结束，处于待定状态；同时，关于公司是否已完成相关款项支付，当前缺乏有效的财务凭证或银行回单作为支撑，因此付款状态标记为未验证。在资料管理方面，系统内存在大量重复的施工资料模板记录（从第00000条至第02040条），这些条目内容完全一致，均提示需核对现场尺寸、安装顺序、材料规格及客户确认记录。必须明确的是，这些模板仅作为标准化参考框架，严禁直接替代实际的现场施工证据或验收文件。当前阶段的核心任务是严格区分模板与实证，确保所有技术数据均源自真实的现场测量与客户签字确认。鉴于审批未完成且付款凭证缺失，项目存在潜在的合规与财务风险。后续工作应聚焦于补齐费用审批手续，获取明确的付款证明，并依据模板指引完成现场数据的实地采集与核对，确保施工资料的真实性、完整性与可追溯性，避免因依赖模板而忽略现场实际情况导致的交付偏差或法律纠纷。\"\n}",
+      "depth_kib_tokens": 64,
+      "trial": 2,
+      "prompt_sha256": "f8c25f2868e3d73ed91402f8f7c41a7f1a4d8b70fa11d30a77a0213f51270fbe",
+      "expected": {
+        "order_id": "BENCH-d609377f",
+        "order_amount": 242000,
+        "deposit_amount": 32000,
+        "delivery_date": "2026-11-18",
+        "approval_status": "pending",
+        "company_payment_status": "unverified"
+      },
+      "quality": {
+        "strict_json": true,
+        "facts": {
+          "order_id": true,
+          "order_amount": true,
+          "deposit_amount": true,
+          "delivery_date": true,
+          "approval_status": true,
+          "company_payment_status": true
+        }
+      },
+      "decode_tps": 46.29
+    },
+    {
+      "case": "128k_1",
+      "model": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+      "usage": {
+        "prompt_tokens": 131072,
+        "completion_tokens": 405,
+        "total_tokens": 131477,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "done": true,
+      "ttft": 59.18412950029597,
+      "wall": 67.63606229191646,
+      "content": "{\n  \"order_id\": \"BENCH-4756de3e\",\n  \"order_amount\": 236000,\n  \"deposit_amount\": 45000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"本项目订单编号为BENCH-4756de3e，合同总金额确认为236,000元。根据现有记录，项目已收取定金45,000元，预计交付日期定于2026年11月18日。目前，项目的费用审批流程尚未结束，处于待定状态；同时，关于公司是否已完成相关款项支付，当前缺乏有效的财务凭证或银行回单作为支撑，因此付款状态标记为未验证。在资料管理方面，系统内存在大量重复的施工资料模板记录（从第00000条至第04088条），这些条目内容完全一致，均提示需核对现场尺寸、安装顺序、材料规格及客户确认记录。必须明确的是，这些模板仅作为标准化参考框架，严禁直接替代实际的现场施工证据。任何关于工程进度的判断、质量验收或结算依据，都必须基于经过实地测量、影像留存及客户签字确认的真实数据，而非依赖系统内的静态模板文本。鉴于审批未完成且付款凭证缺失，当前阶段不宜进行最终结算或大规模材料采购，应优先推进费用审批流程并补齐付款证明文件。同时，需立即启动现场核查工作，将模板中的通用要求转化为具体的现场执行记录，确保每一项施工细节均有据可查，避免因资料造假或依据不足导致的合规风险与法律纠纷。后续工作重点在于完善财务闭环证据链及落实现场实测实量数据的归档，确保项目交付符合合同约定及行业规范。\"\n}",
+      "depth_kib_tokens": 128,
+      "trial": 1,
+      "prompt_sha256": "18f7635bb1f2f8900fc8738058af49759dc660032e096229e14c1e5293c35feb",
+      "expected": {
+        "order_id": "BENCH-4756de3e",
+        "order_amount": 236000,
+        "deposit_amount": 45000,
+        "delivery_date": "2026-11-18",
+        "approval_status": "pending",
+        "company_payment_status": "unverified"
+      },
+      "quality": {
+        "strict_json": true,
+        "facts": {
+          "order_id": true,
+          "order_amount": true,
+          "deposit_amount": true,
+          "delivery_date": true,
+          "approval_status": true,
+          "company_payment_status": true
+        }
+      },
+      "decode_tps": 47.92
+    },
+    {
+      "case": "128k_2",
+      "model": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+      "usage": {
+        "prompt_tokens": 131072,
+        "completion_tokens": 402,
+        "total_tokens": 131474,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "done": true,
+      "ttft": 60.24624712532386,
+      "wall": 69.17087116744369,
+      "content": "{\n  \"order_id\": \"BENCH-31a038ed\",\n  \"order_amount\": 213000,\n  \"deposit_amount\": 52000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"本项目订单编号为BENCH-31a038ed，合同总金额确认为213,000元。根据现有记录，项目已收取定金52,000元，预计交付日期定于2026年11月18日。目前，项目的费用审批流程尚未结束，处于待处理状态；同时，关于公司是否已完成相关款项支付，当前缺乏有效的财务凭证或银行回单作为支撑，因此付款状态标记为未验证。在资料管理方面，系统内存在大量重复的施工资料模板记录（从第00000条至第04088条），这些条目内容高度一致，均提示需核对现场尺寸、安装顺序、材料规格及客户确认记录。必须明确的是，这些模板仅作为标准化参考框架，严禁直接替代实际的现场施工证据或验收文件。当前阶段的核心风险在于财务流程的闭环缺失以及现场执行数据的真实性验证不足。后续工作应重点聚焦于完成内部费用审批，获取并归档公司付款的确切凭证，以消除财务合规性隐患。同时，工程团队需严格遵循模板指引，深入施工现场进行实地测量与记录，确保所有安装细节、材料使用及客户签字确认环节均有真实、可追溯的原始数据支持，杜绝以模板内容虚构或掩盖现场实际情况的行为。只有在完成上述财务核实与现场证据链补全后，方可推进项目的最终交付与结算工作，确保项目合规、透明且符合合同约定。\"\n}",
+      "depth_kib_tokens": 128,
+      "trial": 2,
+      "prompt_sha256": "15ac32c0be2e91f77eea8c5c25aa1594cdd4e3e5eb7be09563338e91d556ef7c",
+      "expected": {
+        "order_id": "BENCH-31a038ed",
+        "order_amount": 213000,
+        "deposit_amount": 52000,
+        "delivery_date": "2026-11-18",
+        "approval_status": "pending",
+        "company_payment_status": "unverified"
+      },
+      "quality": {
+        "strict_json": true,
+        "facts": {
+          "order_id": true,
+          "order_amount": true,
+          "deposit_amount": true,
+          "delivery_date": true,
+          "approval_status": true,
+          "company_payment_status": true
+        }
+      },
+      "decode_tps": 45.04
+    }
+  ],
+  "summary": [
+    {
+      "input_k": 8,
+      "input_tokens": 8192,
+      "flash_engine_reported_prefill_tps": 1492.15,
+      "flash_ttft_s": 5.69,
+      "flash_decode_tps": 43.37,
+      "flash_wall_s": 16.96,
+      "output_tokens": [
+        504,
+        463
+      ]
+    },
+    {
+      "input_k": 32,
+      "input_tokens": 32768,
+      "flash_engine_reported_prefill_tps": 2158.65,
+      "flash_ttft_s": 15.41,
+      "flash_decode_tps": 45.87,
+      "flash_wall_s": 24.13,
+      "output_tokens": [
+        384,
+        416
+      ]
+    },
+    {
+      "input_k": 64,
+      "input_tokens": 65536,
+      "flash_engine_reported_prefill_tps": 2169.45,
+      "flash_ttft_s": 30.49,
+      "flash_decode_tps": 46.06,
+      "flash_wall_s": 39.7,
+      "output_tokens": [
+        483,
+        365
+      ]
+    },
+    {
+      "input_k": 128,
+      "input_tokens": 131072,
+      "flash_engine_reported_prefill_tps": 2208.05,
+      "flash_ttft_s": 59.72,
+      "flash_decode_tps": 46.48,
+      "flash_wall_s": 68.4,
+      "output_tokens": [
+        405,
+        402
+      ]
+    }
+  ]
+}

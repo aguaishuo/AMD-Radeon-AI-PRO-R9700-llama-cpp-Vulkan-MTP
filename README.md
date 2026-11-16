@@ -2,21 +2,11 @@
 
 > RDNA4 (`gfx1201`) 推理实测：llama.cpp Vulkan + MTP / DFlash2，以及原生 Linux vLLM/Radiance + DFlash。
 >
-> **Current HP production (since 2026-10-13):** the two 27B slots serve **native vLLM/Radiance + DFlash**
-> (`--speculative-config method=dflash`, not llama.cpp `--spec-type draft-mtp` / `draft-dflash`).
-> 35B text and VL-30B stay on Vulkan. Four selectable slots, **one GPU model active at a time**.
-> Canonical write-up: [docs/native-vllm-four-slots-20261013.md](docs/native-vllm-four-slots-20261013.md)
-> · follow-up [exact 8K–128K native depth sweep](docs/native-depth-scaling-20261013.md)
-> · [per-run data](results/2026-10-13-native-four-slots.json).
+> **现用 X99（2026-11-16 实测）**：原HP的R9700与Ubuntu业务已迁至精粤X99-TI D3 PLUS／Xeon E5-2696 v3；新换内存实读4×32GB DDR3-1866。标准27B仍走原生vLLM/Radiance＋DFlash；Flash UD-Q4_K_XL走Strata HIP，日常总窗口143360 token、预填分块16K。窗口包含输入和回复；一次测试通过不代表长期稳定。
 >
-> **Do not confuse with 2026-10-04:** that evening's Vulkan DFlash2 trial and same-night rollback to
-> **llama.cpp MTP n-max 2** applied only to the historical GGUF/`--spec-type draft-mtp` path.
-> Root [`docker-compose.yml`](docker-compose.yml) is the **historical Vulkan template** (MTP / Vulkan
-> DFlash2 examples) — not the live HP coordinator compose. Native production is documented in the
-> migration report above, not by copying this file onto the host.
+> **[新内存X99 Flash／27B与旧HP四档对照](docs/x99-vs-hp-27b-flash-context-20261116.md)** · [2026年旧HP历史参考](docs/history-hp-ryzen5700x-r9700-2026.md) · [11-05 X99迁移阶段测试](docs/x99-27b-retest-20261105.md)。
 >
-> Earlier Vulkan measurements remain dated historical results; their server-side timings
-> are a different metric from the new end-to-end SSE estimates.
+> 原HP为Ryzen 7 5700X／32GB DDR4／R9700，2026年数据是历史基准，后续硬件、内核和部分窗口已变；原生SSE、Vulkan服务器timings与Flash日志预填不是完全相同指标。旧仓库根目录 [`docker-compose.yml`](docker-compose.yml) 是历史Vulkan模板，不代表当前线上配置。
 
 [![GPU](https://img.shields.io/badge/GPU-AMD%20Radeon%20AI%20PRO%20R9700-red)](https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/r9700.html)
 [![Backend](https://img.shields.io/badge/Backend-Vulkan%20%2B%20vLLM-blue)](docs/native-vllm-four-slots-20261013.md)
@@ -39,7 +29,7 @@ functional/performance check, not completed long-term stability qualification.
 
 本轮27B日常表现整体接近：标准版基本持平；无审核版中文约快35%、长文生成约慢8%。
 代码失败、事实扩大和两条KFD切换报错均保留，不能把“能运行”写成全部校验通过。
-Current total contexts are **163840 abliterated / 145000 standard**; the older tables below
+At the 2026-11-05 retest, total contexts were **163840 abliterated / 145000 standard**; the older tables below
 remain dated historical measurements. Kernel/firmware and one context setting also changed,
 so these are not controlled CPU-only results.
 
@@ -48,7 +38,7 @@ so these are not controlled CPU-only results.
 
 ---
 
-## Hardware / 硬件配置
+## Historical HP Hardware / 原HP历史硬件配置
 
 Historical Vulkan environment below. The 2026-10-13 session used kernel **7.0.0-38-generic**
 and the pinned native stack in the [new report](docs/native-vllm-four-slots-20261013.md);
@@ -68,7 +58,7 @@ older build/driver labels are not a fresh verification of every current componen
 
 ## Models Tested / 已测试模型
 
-**Current slots (2026-10-13):**
+**Historical HP slots (2026-10-13; not current X99 configuration):**
 
 | Slot | Model | Backend | Total context |
 |---|---|---|---:|
@@ -100,7 +90,7 @@ Native cold reload took **177.7–204.9 s**, so hot token/s is not switching lat
 
 ---
 
-## Benchmark Results / 测试结果
+## Historical HP Benchmark Results / 原HP历史测试结果
 
 ### 2026-10-13 follow-up — exact 8K / 32K / 64K / 128K native input sweep
 
