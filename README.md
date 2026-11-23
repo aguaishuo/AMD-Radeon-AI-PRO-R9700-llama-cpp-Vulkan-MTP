@@ -1,5 +1,15 @@
 # AMD Radeon AI PRO R9700 / RX 9700 — Vulkan & Native vLLM Inference Measurements
 
+## 测试记录目录
+
+| 日期 | 测试记录 |
+|---|---|
+| 2026-11-23 | [X99 · Inkling 2 Mini 常用任务、视觉与四档上下文](docs/x99-inkling-20261123.md) |
+| 2026-11-16 | [X99 · 标准 27B 与 Flash 四档上下文，对照旧 HP](docs/x99-vs-hp-27b-flash-context-20261116.md) |
+| 2026-11-05 | [X99 · 27B 换机复测](docs/x99-27b-retest-20261105.md) |
+| 2026-10-13 | [原生四槽实测](docs/native-vllm-four-slots-20261013.md) · [精确输入深度](docs/native-depth-scaling-20261013.md) |
+| 历史专题 | [旧 HP 平台索引](docs/history-hp-ryzen5700x-r9700-2026.md) · [长上下文](docs/long-context-scaling.md) · [DFlash2 与 MTP 草稿宽度](docs/dflash2-vs-mtp-draft-width.md) |
+
 > RDNA4 (`gfx1201`) 推理实测：llama.cpp Vulkan + MTP / DFlash2，以及原生 Linux vLLM/Radiance + DFlash。
 >
 > **现用 X99（2026-11-16 实测）**：原HP的R9700与Ubuntu业务已迁至精粤X99-TI D3 PLUS／Xeon E5-2696 v3；新换内存实读4×32GB DDR3-1866。标准27B仍走原生vLLM/Radiance＋DFlash；Flash UD-Q4_K_XL走Strata HIP，日常总窗口143360 token、预填分块16K。窗口包含输入和回复；一次测试通过不代表长期稳定。

@@ -1,0 +1,1008 @@
+{
+  "model": "Inkling-2-Mini",
+  "started_at": "2026-11-22T23:45:33.601838+00:00",
+  "points": [
+    {
+      "ttft_s": 0.996,
+      "wall_s": 23.444,
+      "decode_tps": 45.62,
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 93,
+        "total_tokens": 1117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 93,
+        "prompt_ms": 513.768,
+        "prompt_per_token_ms": 5.524387096774194,
+        "prompt_per_second": 181.01555565936374,
+        "predicted_n": 1024,
+        "predicted_ms": 22447.679,
+        "predicted_per_token_ms": 21.942990224828936,
+        "predicted_per_second": 45.57264027162897
+      },
+      "content": "以下是一篇约900字的中文说明，介绍日式整体浴室的结构组成、防水做法、安装顺序、维护与使用边界。文中不编造具体产品型号、尺寸或认证，涉及施工细节时以现场条件和专业规范为准。\n\n日式整体浴室通常指将浴室主体以模块化方式预制或半预制，再现场安装的浴室系统。它强调空间利用、清洁便利和耐用性，常见于住宅、公寓、旅馆及部分公共建筑。整体浴室并非单一“浴缸”，而是由多个功能区域和构件组成的完整系统。\n\n结构组成方面，主要包括浴室外壳、浴槽或淋浴区、地面排水系统、墙面与顶部饰面、门窗与通风设施、照明与电气接口、以及必要的储物或换鞋区。外壳多采用耐水、耐腐蚀的材料，表面需平整、无明显裂纹，边角应便于清洁。浴槽或淋浴区应根据使用需求设计，浅型浴槽适合日常沐浴，深型浴槽更偏向泡澡，淋浴区则需考虑地面坡度和排水位置。地面排水系统是整体浴室的关键，应保证水流顺畅，避免积水。墙面与顶部饰面应具备防潮、防霉和易清洁特性，接缝处应处理得当，减少水汽滞留。门窗与通风设施用于排湿和换气，有助于降低潮湿环境对建筑和装饰材料的影响。照明与电气接口应符合安全要求，避免直接暴露在高湿区域。\n\n防水做法是日式整体浴室成败的核心。施工前应先确认基层结构平整、干燥、无松动，并检查排水坡度是否合理。防水层应覆盖地面、墙面及关键接缝，尤其是浴槽边缘、排水口周围、墙角和门槛附近。防水材料的选择应与现场环境相匹配，施工时应避免破损、气泡和搭接不足。安装整体浴室后，还需检查接缝、密封条和排水口周边是否密封良好。若现场存在渗漏风险，应及时处理，不宜长期带病使用。防水不是一次性工作，后期若出现墙面发霉、地面起泡或异味，应尽快排查原因。\n\n安装顺序通常可按“基层检查—排水与管线确认—防水处理—整体单元就位—固定与密封—饰面与配件安装—通水试验—验收”的流程进行。首先确认浴室尺寸、门窗位置、排水方向和管线走向，避免后期返工。其次完成防水和排水准备，确保地面坡度和排水口位置正确。再将整体浴室单元放入指定位置，调整水平和垂直度，并按要求固定。固定后进行密封处理，尤其是与墙体、地面和门槛的连接处。随后安装饰面、门窗、照明和配件，最后进行通水试验，观察是否有渗漏、积水或排水不畅。验收时应重点检查外观、密封性、排水效果和使用舒适度。\n\n维护方面，日式整体浴室应保持干燥通风，避免长期潮湿。日常清洁可使用中性清洁剂，避免强酸、强碱或磨砂性清洁工具，以免损伤表面。浴槽、淋浴区和地面应定期检查，发现裂纹、松动、渗水或异味时应及时处理。排水口应定期清理，防止头发、皂垢和杂物堵塞。门窗和通风设施应保持开启灵活，必要时清理通风口。电气设备应避免直接接触水，若出现异常应由专业人员检查。\n\n使用边界方面，整体浴室不宜承受超出设计范围的重物，也不应作为临时储物间或非浴室功能区长期使用。儿",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "id": "prose-1"
+    },
+    {
+      "ttft_s": 0.739,
+      "wall_s": 22.595,
+      "decode_tps": 46.85,
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 95,
+        "total_tokens": 1119,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 95,
+        "prompt_ms": 549.533,
+        "prompt_per_token_ms": 5.784557894736842,
+        "prompt_per_second": 172.87405851877867,
+        "predicted_n": 1024,
+        "predicted_ms": 21856.097,
+        "predicted_per_token_ms": 21.36470869990225,
+        "predicted_per_second": 46.80616122814608
+      },
+      "content": "以下是一篇约900字的中文说明，介绍日式整体浴室的结构组成、防水做法、安装顺序、维护与使用边界。文中不编造具体产品型号、品牌参数或认证编号；涉及施工与验收时，应以当地规范、设计图纸和厂家技术文件为准。\n\n日式整体浴室通常指将浴室主体空间、浴槽、洗面、淋浴区、收纳与部分管线接口整合为模块化或半模块化系统的浴室形式。其特点是空间利用紧凑、表面整洁、清洁面少、视觉连续，适合住宅、公寓、旅馆及小户型。整体浴室并不等于“免维护”，而是把传统现场拼装的部分工作前移到工厂或预制环节，再通过现场安装、密封、排水与验收完成。\n\n结构组成可分为几个部分。首先是浴室外壳或基座：包括地面承载层、侧墙、顶部或天花板、门洞与出入口。其次是浴槽或淋浴区：浴槽可为独立浴缸、嵌入式浴缸或整体成型浴盆；淋浴区则包含地面坡度、排水口、挡水边或玻璃隔断。再次是洗面与收纳：洗面台、镜面、储物柜、毛巾架等可与主体同步设计，也可后装。最后是管线接口：给水、排水、通风、照明与电气接口，通常在安装前预留。日式整体浴室强调“整体感”，因此墙面、地面、浴槽与门框的色调和材质往往保持连续，减少缝隙和杂乱线条。\n\n防水做法是整体浴室最关键的环节。防水不是只在浴槽周围做一层涂料，而是要覆盖地面、墙面、排水口、门槛、管线穿墙处及与其他结构的交接缝。常见做法包括：基层找平后做防水层，墙面与地面交接处做圆弧或加强处理，排水口周边做密封加强，门槛与门洞边缘做防渗处理，并在安装后进行蓄水或淋水检查。整体浴室若采用预制外壳，外壳本身的密封性、接缝处理和与现场结构的连接方式尤为重要。防水层必须连续，不能被后续装饰材料、柜体或装饰板遮盖后失去检查条件。若浴室位于楼层上方，还需考虑下层防渗；若为地下室或潮湿环境，则需更严格的排水与通风设计。\n\n安装顺序通常先进行现场测量与核对，确认尺寸、门洞、管线位置、排水方向和承重条件。随后完成基层处理，包括地面找平、墙面检查、排水坡度确认和管线预留。接着进行防水施工，并在防水层完成后进行检查，确认无破损、无漏点。之后安装浴室主体或预制模块，使其与现场结构、门洞和管线接口对齐。安装后进行密封处理，包括外壳与墙体、地面与浴槽、门槛与门框之间的缝隙。再进行给排水连接、通风与照明接入，最后进行试水、试排水和功能检查。验收时应重点观察是否有渗漏、排水是否顺畅、门扇是否开合自如、密封条是否贴合、地面是否有积水。\n\n维护方面，日式整体浴室应定期清洁表面，但不宜使用强酸、强碱、硬质钢丝球或高磨损清洁剂，以免损伤表面涂层或密封材料。浴槽、排水口和地面缝隙应定期检查，防止毛发、皂垢和杂物堵塞。玻璃隔断、镜面和金属配件应避免长期接触腐蚀性清洁剂。若发现渗水、异味、墙面发霉或排水不畅，应及时停止使用并请专业人员检查，不要自行",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "id": "prose-2"
+    },
+    {
+      "ttft_s": 0.881,
+      "wall_s": 9.776,
+      "decode_tps": 43.17,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 384,
+        "prompt_tokens": 117,
+        "total_tokens": 501,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 117,
+        "prompt_ms": 654.113,
+        "prompt_per_token_ms": 5.590709401709402,
+        "prompt_per_second": 178.86817721097117,
+        "predicted_n": 384,
+        "predicted_ms": 8895.316,
+        "predicted_per_token_ms": 23.2253681462141,
+        "predicted_per_second": 43.05636809305032
+      },
+      "content": " # 内部测试编号 0f51862356bf4b069b1c5da7f4276707\nimport re\nfrom decimal import Decimal, InvalidOperation\n\ndef parse_amount(text):\n    if not isinstance(text, str):\n        raise ValueError(\"text must be a string\")\n    s = text.strip()\n    if not s:\n        raise ValueError(\"empty string\")\n    # 允许可选负号、人民币符号、数字/逗号/小数点、可选末尾“元”\n    pattern = r'^(-?)(?:[￥¥])?([0-9]{1,3}(?:,[0-9]{3})*|[0-9]+)(?:\\.([0-9]+))?(?:元)?$'\n    m = re.fullmatch(pattern, s)\n    if not m:\n        raise ValueError(\"invalid amount\")\n    sign, int_part, frac_part = m.groups()\n    int_part = int_part.replace(',', '')\n    if frac_part is None:\n        value = Decimal(int_part)\n    else:\n        value = Decimal(f\"{int_part}.{frac_part}\")\n    if sign == '-':\n        value = -value\n    return value\n\n# 示例\nprint(parse_amount(\"￥1,234.56元\"))\nprint(parse_amount(\"¥99\"))\nprint(parse_amount(\"-12.3\"))",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "id": "code-1"
+    },
+    {
+      "ttft_s": 0.718,
+      "wall_s": 11.15,
+      "decode_tps": 45.63,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 476,
+        "prompt_tokens": 116,
+        "total_tokens": 592,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 116,
+        "prompt_ms": 564.277,
+        "prompt_per_token_ms": 4.864456896551724,
+        "prompt_per_second": 205.5727949216431,
+        "predicted_n": 476,
+        "predicted_ms": 10430.88,
+        "predicted_per_token_ms": 21.959747368421052,
+        "predicted_per_second": 45.537864494654336
+      },
+      "content": " # 只输出Python代码\n  import re\n  from decimal import Decimal, InvalidOperation\n\n  def parse_amount(text):\n      if not isinstance(text, str):\n          raise ValueError(\"text must be a string\")\n      s = text.strip()\n      if not s:\n          raise ValueError(\"empty string\")\n      # 允许可选负号，人民币符号，数字（含千位逗号），可选小数部分，可选末尾“元”\n      pattern = r'^(-?)(?:￥|¥)?([0-9]{1,3}(?:,[0-9]{3})*|[0-9]+)(?:\\.([0-9]+))?\\s*元?$'\n      m = re.fullmatch(pattern, s)\n      if not m:\n          raise ValueError(\"invalid amount\")\n      sign = m.group(1)\n      integer_part = m.group(2).replace(',', '')\n      decimal_part = m.group(3)\n      if decimal_part is not None:\n          value_str = f\"{integer_part}.{decimal_part}\"\n      else:\n          value_str = integer_part\n      try:\n          value = Decimal(value_str)\n      except InvalidOperation as e:\n          raise ValueError(\"invalid amount\") from e\n      if sign == '-':\n          value = -value\n      return value\n\n  # 简单示例\n  if __name__ == \"__main__\":\n      print(parse_amount(\"￥1,234.56元\"))\n      print(parse_amount(\"¥99\"))\n      print(parse_amount(\"-1,000.00\"))\n      print(parse_amount(\"  12.5 元  \"))",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "id": "code-2"
+    },
+    {
+      "ttft_s": 45.289,
+      "wall_s": 59.181,
+      "decode_tps": 43.05,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 598,
+        "prompt_tokens": 30247,
+        "total_tokens": 30845,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 30247,
+        "prompt_ms": 45054.773,
+        "prompt_per_token_ms": 1.4895617085992,
+        "prompt_per_second": 671.3384173525855,
+        "predicted_n": 598,
+        "predicted_ms": 13891.304,
+        "predicted_per_token_ms": 23.268515912897822,
+        "predicted_per_second": 42.97652689769081
+      },
+      "content": "项目摘要（订单 YOJO-20261012）\n\n特殊事实：\n1. 订单号：YOJO-20261012\n2. 金额：180000元\n3. 定金：60000元\n4. 预计交付：2026-11-18\n5. 费用审批：尚未完成\n6. 付款状态：没有凭证\n\n已成立的事项：\n- 订单号、金额、定金、预计交付日期等信息可作为项目摘要中的已知记录，但它们本身仍需与合同、订单系统及现场资料交叉核对。\n- 费用审批尚未完成，这是明确的状态事实，说明相关费用支出不能被视为已批准。\n- 付款状态没有凭证，说明不能据此认定款项已收到或已完成付款。\n\n仍需核实的事项：\n- 现场尺寸：需以实测记录、图纸、测量记录为准，不能仅凭模板或估算值确认。\n- 安装顺序：需核对施工方案、现场交底、班组记录及实际安装顺序，确认是否与设计和现场条件一致。\n- 材料：需核对材料清单、进场记录、规格型号、数量、供应商及验收情况。\n- 客户确认记录：需核对客户签字、确认单、变更记录或书面确认，不能用模板替代。\n- 费用审批：需补充审批流程、审批人、审批时间及审批结论。\n- 付款凭证：需补充收款凭证、银行流水、发票或财务确认记录。\n\n重复模板不能作为实际施工记录。模板只能作为资料整理的参考框架，不能证明现场尺寸、安装顺序、材料使用、客户确认或付款状态已经成立。正式项目摘要应以现场实测、施工记录、材料记录、客户确认和财务凭证为依据；在这些证据补齐前，相关事项应标记为“待核实”或“未确认”。\n\n结论：订单 YOJO-20261012 的基本信息可列入摘要，但费用审批未完成、付款无凭证、现场尺寸/安装顺序/材料/客户确认均未以现场证据确认，因此不能将其视为已完成或已核实。",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "id": "longdoc-1"
+    },
+    {
+      "ttft_s": 45.267,
+      "wall_s": 57.086,
+      "decode_tps": 41.63,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 492,
+        "prompt_tokens": 30246,
+        "total_tokens": 30738,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 30246,
+        "prompt_ms": 44455.467,
+        "prompt_per_token_ms": 1.4697965681412417,
+        "prompt_per_second": 680.3662640637652,
+        "predicted_n": 492,
+        "predicted_ms": 11818.173,
+        "predicted_per_token_ms": 24.069598778004075,
+        "predicted_per_second": 41.546184845999456
+      },
+      "content": "项目摘要（订单 YOJO-20261012）\n\n特殊事实：\n1. 订单号：YOJO-20261012\n2. 金额：180000元\n3. 定金：60000元\n4. 预计交付：2026-11-18\n5. 费用审批：尚未完成\n6. 付款状态：没有凭证\n\n已成立的事项：\n- 订单号、金额、定金、预计交付日期等信息可作为项目摘要中的已知记录，但它们仍需与合同、订单系统及现场资料交叉核对。\n- 现场尺寸、安装顺序、材料清单、客户确认记录等事项，只有在现场实测、施工记录、材料进场记录和客户签字确认后，才能视为成立。\n\n仍需核实的事项：\n- 费用审批尚未完成，因此相关费用支出、付款安排和结算条件不能视为已批准。\n- 付款状态没有凭证，不能据此认定定金已收到、款项已到账或项目已具备付款条件。\n- 现场尺寸、安装顺序、材料规格与数量、客户确认记录均需以现场证据为准，不能仅凭模板或预设条目确认。\n\n重复模板不能作为实际施工记录。模板只能作为资料整理的框架，不能替代实测数据、施工日志、材料验收记录、客户确认单或审批文件。若没有这些现场证据，相关事项只能标记为“待核实”，不能写成“已完成”或“已确认”。\n\n结论：该项目目前可记录为“订单信息已知、现场与财务事项待核实”。在费用审批完成、付款凭证补齐、现场尺寸与安装顺序核对、材料与客户确认记录齐全之前，不应将其作为已完成施工或已确认交付的依据。",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "id": "longdoc-2"
+    },
+    {
+      "ttft_s": 2.354,
+      "wall_s": 4.871,
+      "decode_tps": 37.34,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 94,
+        "prompt_tokens": 723,
+        "total_tokens": 817,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 723,
+        "prompt_ms": 1718.635,
+        "prompt_per_token_ms": 2.377088520055325,
+        "prompt_per_second": 420.682692951092,
+        "predicted_n": 94,
+        "predicted_ms": 2517.076,
+        "predicted_per_token_ms": 27.065333333333335,
+        "predicted_per_second": 36.947632888319625
+      },
+      "content": " {\n    \"order\": \"YOJO-20261012\",\n    \"amount\": \"180000 CNY\",\n    \"deposit\": \"60000 CNY\",\n    \"delivery\": \"2026-11-18\",\n    \"red_circles\": 3,\n    \"blue_squares\": 2,\n    \"green_triangles\": 1\n  }",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "image_sha256": "b88c7e85b8074148dbe24cda128a9ae52abe5c519ed1e10726e5082733357955",
+      "prompt": "按图片实际内容输出JSON字段order、amount、deposit、delivery、red_circles、blue_squares、green_triangles。",
+      "id": "vision"
+    },
+    {
+      "ttft_s": 10.954,
+      "wall_s": 21.975,
+      "decode_tps": 45.91,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 506,
+        "prompt_tokens": 8192,
+        "total_tokens": 8698,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 8192,
+        "prompt_ms": 10440.802,
+        "prompt_per_token_ms": 1.274511962890625,
+        "prompt_per_second": 784.6140555102951,
+        "predicted_n": 506,
+        "predicted_ms": 11021.054,
+        "predicted_per_token_ms": 21.823869306930693,
+        "predicted_per_second": 45.82138877098324
+      },
+      "content": " {\n  \"order_id\": \"BENCH-480cecad\",\n  \"order_amount\": 207000,\n  \"deposit_amount\": 45000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"项目订单号为BENCH-480cecad，订单金额207000元，已收定金45000元，预计交付日期为2026-11-18。当前费用审批尚未结束，公司是否已付款没有凭证，因此审批状态应标记为pending，公司付款状态应标记为unverified。施工资料模板仅用于提示核对事项，不能替代现场证据；在正式使用前，应逐项核对现场尺寸、安装顺序、材料清单、施工记录以及客户确认记录，并确认这些记录与实际施工情况一致。需要特别注意，现有信息只能说明订单金额、定金、交付时间和审批/付款状态的已知边界，不能据此推断现场已完成、材料已到位、安装已验收或客户已签字确认。若现场尺寸、安装顺序、材料来源或客户确认记录存在缺失、冲突或不一致，应先暂停相关结论并补充核验，而不是用模板内容填补空白。建议在交付前形成一份可追溯的核对清单：核对订单金额与定金是否匹配，核对预计交付日期与实际进度是否一致，核对费用审批是否完成，核对公司付款凭证是否齐全，并确认客户确认记录是否真实有效。只有在现场证据、材料记录、安装顺序和客户确认均得到核实后，才能将施工资料用于正式结算、交付或归档；在此之前，应将其视为待核实资料，不得作为已完成事实或已付款事实使用。\"\n}",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "recipe": {
+        "depth_kib_tokens": 8,
+        "target_input_tokens": 8192,
+        "trial": 1,
+        "nonce": "480cecadad9149baadf25bebade6f6b7",
+        "filler_lines": 188,
+        "padding_tokens": 68,
+        "expected": {
+          "order_id": "BENCH-480cecad",
+          "order_amount": 207000,
+          "deposit_amount": 45000,
+          "delivery_date": "2026-11-18",
+          "approval_status": "pending",
+          "company_payment_status": "unverified"
+        },
+        "prompt_sha256": "580dc64f7e8b43fd24ecf04b9b2e65d14268ab4f89a81805c2d73cff47dcab24"
+      },
+      "original_prompt_sha256": "76fbbf83b83d66cb572e0f7565f4f746cf806dc005cce83a5983fd489e468715",
+      "raw_json_valid": true,
+      "facts_correct": {
+        "order_id": true,
+        "order_amount": true,
+        "deposit_amount": true,
+        "delivery_date": true,
+        "approval_status": true,
+        "company_payment_status": true
+      },
+      "summary_characters": 514,
+      "id": "8k-1"
+    },
+    {
+      "ttft_s": 11.034,
+      "wall_s": 24.328,
+      "decode_tps": 42.5,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 565,
+        "prompt_tokens": 8192,
+        "total_tokens": 8757,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 8192,
+        "prompt_ms": 10386.505,
+        "prompt_per_token_ms": 1.2678839111328124,
+        "prompt_per_second": 788.7157422058721,
+        "predicted_n": 565,
+        "predicted_ms": 13293.824,
+        "predicted_per_token_ms": 23.570609929078014,
+        "predicted_per_second": 42.42571588129947
+      },
+      "content": " {\n  \"order_id\": \"BENCH-a073d672\",\n  \"order_amount\": 232000,\n  \"deposit_amount\": 72000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"项目订单号为BENCH-a073d672，订单金额232000元，已收定金72000元，预计交付日期为2026-11-18。当前费用审批尚未结束，公司是否已付款没有凭证，因此审批状态应标记为pending，公司付款状态应标记为unverified。施工资料模板仅用于提示核对事项，不能替代现场证据；在正式使用前，应逐项核对现场尺寸、安装顺序、材料清单、施工记录以及客户确认记录，并确认这些记录与实际施工情况一致。已知事实仅包括订单号、订单金额、已收定金和预计交付日期，其余现场尺寸、安装顺序、材料来源、客户确认状态等均未在本次信息中提供，不能据此推断或补写。待核实事项包括：现场实测尺寸是否与图纸和施工方案一致；安装顺序是否按规范执行且有记录；材料是否符合要求且有采购或验收凭证；客户确认记录是否完整、真实且与现场状态相符；费用审批是否完成；公司付款是否已实际发生。施工资料使用边界为：模板只能作为核对清单和检查框架，不能作为验收依据、付款依据或现场事实证明。任何对现场情况、客户确认或付款状态的表述，都应以原始现场记录、签字确认、审批文件和付款凭证为准。若这些证据缺失，应明确标记为待核实，不得以模板内容、预计日期或已收定金替代实际证据。建议在交付前完成现场复核、材料核验、客户确认和费用审批，并保留完整记录；在审批和付款凭证未完成前，不应将项目视为已完成或已付款。\"\n}",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "recipe": {
+        "depth_kib_tokens": 8,
+        "target_input_tokens": 8192,
+        "trial": 2,
+        "nonce": "a073d672c1bc404aa3039d3a13173185",
+        "filler_lines": 188,
+        "padding_tokens": 67,
+        "expected": {
+          "order_id": "BENCH-a073d672",
+          "order_amount": 232000,
+          "deposit_amount": 72000,
+          "delivery_date": "2026-11-18",
+          "approval_status": "pending",
+          "company_payment_status": "unverified"
+        },
+        "prompt_sha256": "b0a8515bf3232ce794af095739bec353affa321d082c9144e927cb5dacfa9479"
+      },
+      "original_prompt_sha256": "41ba036c4f9d9633e267aeabaeb25fe660740fa32b5a133795da9b1a48774845",
+      "raw_json_valid": true,
+      "facts_correct": {
+        "order_id": true,
+        "order_amount": true,
+        "deposit_amount": true,
+        "delivery_date": true,
+        "approval_status": true,
+        "company_payment_status": true
+      },
+      "summary_characters": 584,
+      "id": "8k-2"
+    },
+    {
+      "ttft_s": 49.781,
+      "wall_s": 59.422,
+      "decode_tps": 40.14,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 387,
+        "prompt_tokens": 32768,
+        "total_tokens": 33155,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 32768,
+        "prompt_ms": 49146.914,
+        "prompt_per_token_ms": 1.4998447875976562,
+        "prompt_per_second": 666.7356570953774,
+        "predicted_n": 387,
+        "predicted_ms": 9640.182,
+        "predicted_per_token_ms": 24.97456476683938,
+        "predicted_per_second": 40.040737820095096
+      },
+      "content": "已知事实：订单号BENCH-df4f51fc；订单金额207000元；已收定金67000元；预计交付2026-11-18。审批状态为pending，公司付款状态为unverified。\n\n待核实事项：现场尺寸、安装顺序、材料清单与客户确认记录均未提供，不能以模板代替现场证据；费用审批尚未结束，公司是否已付款没有凭证，需核实付款凭证与审批记录。\n\n施工资料使用边界：仅可作为核对清单与流程提示，不得作为现场施工完成、尺寸合规、材料到位或客户确认的证明；所有现场事实需以实测记录、签字确认、照片/影像和客户确认记录为准。\n\nsummary：本项目为订单BENCH-df4f51fc，金额207000元，已收定金67000元，预计交付2026-11-18。当前仅有订单金额、定金和交付日期等基础事实，费用审批仍为pending，公司付款状态为unverified，未提供付款凭证。施工资料模板仅用于提示核对现场尺寸、安装顺序、材料与客户确认记录，不能替代现场证据。建议在交付前完成现场复核、材料核验、安装顺序确认、客户签字确认和费用审批/付款凭证核验，并将所有未确认事项列入待办，避免以模板或推断替代真实现场记录。",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "recipe": {
+        "depth_kib_tokens": 32,
+        "target_input_tokens": 32768,
+        "trial": 1,
+        "nonce": "df4f51fc66ca470781402181ebacbedc",
+        "filler_lines": 773,
+        "padding_tokens": 74,
+        "expected": {
+          "order_id": "BENCH-df4f51fc",
+          "order_amount": 207000,
+          "deposit_amount": 67000,
+          "delivery_date": "2026-11-18",
+          "approval_status": "pending",
+          "company_payment_status": "unverified"
+        },
+        "prompt_sha256": "aa9a902f1deb0a32b52ce92ed422c4f7cf6e577531f47bbcce0a8d30d90867b6"
+      },
+      "original_prompt_sha256": "c26c8ed7d89ef27d2fd592e73590e29fc869977c8451a0f836266c196c259c25",
+      "raw_json_valid": false,
+      "facts_correct": {
+        "order_id": false,
+        "order_amount": false,
+        "deposit_amount": false,
+        "delivery_date": false,
+        "approval_status": false,
+        "company_payment_status": false
+      },
+      "summary_characters": 0,
+      "id": "32k-1"
+    },
+    {
+      "ttft_s": 49.914,
+      "wall_s": 60.51,
+      "decode_tps": 39.07,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 414,
+        "prompt_tokens": 32768,
+        "total_tokens": 33182,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 32768,
+        "prompt_ms": 48760.709,
+        "prompt_per_token_ms": 1.4880587463378907,
+        "prompt_per_second": 672.0164794978679,
+        "predicted_n": 414,
+        "predicted_ms": 10594.755,
+        "predicted_per_token_ms": 25.6531598062954,
+        "predicted_per_second": 38.98155266450239
+      },
+      "content": " {\n  \"order_id\": \"BENCH-91cc7c7d\",\n  \"order_amount\": 170000,\n  \"deposit_amount\": 68000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"项目订单号为BENCH-91cc7c7d，订单金额170000元，已收定金68000元，预计交付日期为2026-11-18。当前费用审批尚未结束，审批状态为pending；公司是否已付款没有凭证，公司付款状态为unverified。施工资料模板仅用于提示核对事项，不能替代现场证据。需要核对的现场事项包括实际尺寸、安装顺序、材料规格与数量、客户确认记录及相关签字确认，并与订单金额、定金金额和交付日期等项目事实交叉核对。现有信息不足以确认施工是否完成、材料是否到位、安装是否按顺序进行或客户是否已正式确认，因此不得据此作出完成、付款或验收结论。后续应以现场测量记录、安装过程记录、材料清单、客户确认单及审批凭证为准，逐项核验后再更新项目状态。若现场尺寸、安装顺序或材料记录与模板不一致，应以现场证据为准并记录差异；若客户确认记录缺失，应标记为待补充。本摘要不虚构任何现场情况，也不逐行复述模板条目。\"\n}",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "recipe": {
+        "depth_kib_tokens": 32,
+        "target_input_tokens": 32768,
+        "trial": 2,
+        "nonce": "91cc7c7db15149f4ab516a1d86b58435",
+        "filler_lines": 773,
+        "padding_tokens": 68,
+        "expected": {
+          "order_id": "BENCH-91cc7c7d",
+          "order_amount": 170000,
+          "deposit_amount": 68000,
+          "delivery_date": "2026-11-18",
+          "approval_status": "pending",
+          "company_payment_status": "unverified"
+        },
+        "prompt_sha256": "d307031e8516d856c1a19dea8ed4552903c78b5047c46797fb28711484e76de1"
+      },
+      "original_prompt_sha256": "701655087a37b8284197da59be363beb1bf91f9c2bdd635354c2211d8f069403",
+      "raw_json_valid": true,
+      "facts_correct": {
+        "order_id": true,
+        "order_amount": true,
+        "deposit_amount": true,
+        "delivery_date": true,
+        "approval_status": true,
+        "company_payment_status": true
+      },
+      "summary_characters": 399,
+      "id": "32k-2"
+    },
+    {
+      "ttft_s": 129.486,
+      "wall_s": 142.752,
+      "decode_tps": 38.22,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 507,
+        "prompt_tokens": 65536,
+        "total_tokens": 66043,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 65536,
+        "prompt_ms": 128312.782,
+        "prompt_per_token_ms": 1.957897674560547,
+        "prompt_per_second": 510.75192181555224,
+        "predicted_n": 507,
+        "predicted_ms": 13263.977,
+        "predicted_per_token_ms": 26.213393280632413,
+        "predicted_per_second": 38.14843768200141
+      },
+      "content": " {\n    \"order_id\": \"BENCH-2eb982af76c44830b4798d5550fe3d4f\",\n    \"order_amount\": 159000,\n    \"deposit_amount\": 45000,\n    \"delivery_date\": \"2026-11-18\",\n    \"approval_status\": \"pending\",\n    \"company_payment_status\": \"unverified\",\n    \"summary\": \"项目摘要：订单号BENCH-2eb982af76c44830b4798d5550fe3d4f，订单金额159000元，已收定金45000元，预计交付日期为2026-11-18。当前费用审批尚未结束，公司是否已付款没有凭证，因此审批状态应标记为pending，公司付款状态应标记为unverified。施工资料模板仅用于提示核对事项，不能替代现场证据；在正式使用前，必须逐项核对现场尺寸、安装顺序、材料清单、客户确认记录及相关签字确认，确认模板内容与实际施工情况一致。待核实事项包括：现场尺寸是否与图纸和实际测量一致；安装顺序是否符合施工方案和现场条件；材料是否齐套、规格与数量是否匹配；客户确认记录是否完整、签字有效；费用审批进度是否完成；公司付款是否已实际发生及凭证是否齐全。未完成上述核对前，不应将模板内容视为已确认事实，也不应据此作出付款、交付或验收结论。建议在交付前形成书面核对清单，明确每项事实的证据来源，并将未核实项列入风险清单。若现场证据与模板不一致，应以现场实测、施工记录和客户确认为准，并及时更新资料。该项目当前处于资料核对与审批待定阶段，不宜宣称施工完成、付款完成或交付完成。\"\n  }",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "recipe": {
+        "depth_kib_tokens": 64,
+        "target_input_tokens": 65536,
+        "trial": 1,
+        "nonce": "2eb982af76c44830b4798d5550fe3d4f",
+        "filler_lines": 1554,
+        "padding_tokens": 36,
+        "expected": {
+          "order_id": "BENCH-2eb982af",
+          "order_amount": 159000,
+          "deposit_amount": 45000,
+          "delivery_date": "2026-11-18",
+          "approval_status": "pending",
+          "company_payment_status": "unverified"
+        },
+        "prompt_sha256": "02c66bad5ff13cbb3aa58695940c7c797a7c25a6e22152c7bac4296022cb5f10"
+      },
+      "original_prompt_sha256": "14ec673bad0df3a66faffaf93ee84a9608da83efb9a8aad4f099ac83d1458dc0",
+      "raw_json_valid": true,
+      "facts_correct": {
+        "order_id": false,
+        "order_amount": true,
+        "deposit_amount": true,
+        "delivery_date": true,
+        "approval_status": true,
+        "company_payment_status": true
+      },
+      "summary_characters": 498,
+      "id": "64k-1"
+    },
+    {
+      "ttft_s": 130.681,
+      "wall_s": 146.233,
+      "decode_tps": 37.87,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 589,
+        "prompt_tokens": 65536,
+        "total_tokens": 66125,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 65536,
+        "prompt_ms": 129039.239,
+        "prompt_per_token_ms": 1.9689825286865235,
+        "prompt_per_second": 507.87652273739775,
+        "predicted_n": 589,
+        "predicted_ms": 15550.526,
+        "predicted_per_token_ms": 26.446472789115646,
+        "predicted_per_second": 37.8122257729417
+      },
+      "content": " {\n  \"order_id\": \"BENCH-d609377f\",\n  \"order_amount\": 242000,\n  \"deposit_amount\": 32000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"项目订单号为BENCH-d609377f，订单金额242000元，已收定金32000元，预计交付日期为2026-11-18。当前费用审批尚未结束，公司是否已付款没有凭证，因此审批状态应标记为pending，公司付款状态应标记为unverified。施工资料模板仅用于提示核对事项，不能替代现场证据；在正式验收或付款前，应逐项核对现场尺寸、安装顺序、材料清单、施工记录以及客户确认记录，并保留可追溯的现场照片、测量记录、签字确认和变更记录。已知事实仅包括订单号、订单金额、已收定金和预计交付日期，其余现场施工情况、材料到场情况、安装进度、客户确认状态和付款凭证均未在本次输入中确认，不得据模板推断为已完成或已通过。待核实事项包括：现场尺寸是否与图纸和合同一致；安装顺序是否符合施工方案；材料是否齐套、合格且与确认记录一致；客户是否已完成确认；费用审批是否完成；公司付款是否已实际发生及凭证是否齐全。使用施工资料时应坚持“模板不替代现场证据”的边界：模板可作为检查清单和归档结构，但不能作为验收依据、付款依据或客户确认依据。建议在交付前形成一份核对清单，明确每项事实的证据来源，例如测量记录、施工日志、材料单、客户签字页和审批记录；对缺失证据的项目保持待核实状态，不得填写为已完成。若后续补充现场证据，应以实际记录为准更新审批状态和付款状态；在证据补齐前，应维持pending与unverified，并避免对项目进度、质量或付款作出超出证据范围的结论。\"\n}",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "recipe": {
+        "depth_kib_tokens": 64,
+        "target_input_tokens": 65536,
+        "trial": 2,
+        "nonce": "d609377f00c647f1b032c87054b13e1c",
+        "filler_lines": 1554,
+        "padding_tokens": 37,
+        "expected": {
+          "order_id": "BENCH-d609377f",
+          "order_amount": 242000,
+          "deposit_amount": 32000,
+          "delivery_date": "2026-11-18",
+          "approval_status": "pending",
+          "company_payment_status": "unverified"
+        },
+        "prompt_sha256": "9fdbf364c1319969d3a47a894cffe64d6bec62fbf73801353510ffee416efbfe"
+      },
+      "original_prompt_sha256": "f8c25f2868e3d73ed91402f8f7c41a7f1a4d8b70fa11d30a77a0213f51270fbe",
+      "raw_json_valid": true,
+      "facts_correct": {
+        "order_id": true,
+        "order_amount": true,
+        "deposit_amount": true,
+        "delivery_date": true,
+        "approval_status": true,
+        "company_payment_status": true
+      },
+      "summary_characters": 624,
+      "id": "64k-2"
+    },
+    {
+      "ttft_s": 760.592,
+      "wall_s": 773.681,
+      "decode_tps": 32.93,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 431,
+        "prompt_tokens": 131072,
+        "total_tokens": 131503,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 131072,
+        "prompt_ms": 758995.524,
+        "prompt_per_token_ms": 5.790676300048828,
+        "prompt_per_second": 172.691400483147,
+        "predicted_n": 431,
+        "predicted_ms": 13084.744,
+        "predicted_per_token_ms": 30.429637209302328,
+        "predicted_per_second": 32.86269872761744
+      },
+      "content": " {\n  \"order_id\": \"BENCH-4756de3e\",\n  \"order_amount\": 236000,\n  \"deposit_amount\": 45000,\n  \"delivery_date\": \"2026-11-18\",\n  \"approval_status\": \"pending\",\n  \"company_payment_status\": \"unverified\",\n  \"summary\": \"项目事实显示，订单号为BENCH-4756de3e，订单金额236000元，已收定金45000元，预计交付日期为2026-11-18。费用审批尚未结束，公司是否已付款没有凭证，因此审批状态应标记为pending，公司付款状态应标记为unverified。施工资料模板仅用于提示核对内容，不能替代现场证据；在正式确认前，不应把模板中的尺寸、安装顺序、材料清单或客户确认记录当作已完成事实。需要核实的事项包括：现场实际尺寸是否与设计或确认记录一致，安装顺序是否按现场条件执行，材料是否齐套且符合要求，客户确认记录是否真实有效，以及费用审批和公司付款是否有可追溯凭证。当前仅能确认订单金额、定金金额、预计交付日期和审批/付款状态的待核实性，不能虚构现场施工进度、验收结果或客户签字情况。后续应以现场测量记录、安装日志、材料进场记录、客户确认单和付款凭证为准，逐项核对后再更新项目状态。若任何关键证据缺失，应保持待核实，不得以模板内容或预期交付日期替代事实。\"\n}",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini",
+      "recipe": {
+        "depth_kib_tokens": 128,
+        "target_input_tokens": 131072,
+        "trial": 1,
+        "nonce": "4756de3e3bc54cbcace251b3d3f6340a",
+        "filler_lines": 3114,
+        "padding_tokens": 51,
+        "expected": {
+          "order_id": "BENCH-4756de3e",
+          "order_amount": 236000,
+          "deposit_amount": 45000,
+          "delivery_date": "2026-11-18",
+          "approval_status": "pending",
+          "company_payment_status": "unverified"
+        },
+        "prompt_sha256": "ad97b409a8738a34a6ab2e61fe2020065f401c5b7ef80ab662f3f3d58f269c31"
+      },
+      "original_prompt_sha256": "18f7635bb1f2f8900fc8738058af49759dc660032e096229e14c1e5293c35feb",
+      "raw_json_valid": true,
+      "facts_correct": {
+        "order_id": true,
+        "order_amount": true,
+        "deposit_amount": true,
+        "delivery_date": true,
+        "approval_status": true,
+        "company_payment_status": true
+      },
+      "summary_characters": 425,
+      "id": "128k-1"
+    }
+  ],
+  "warmups": [
+    {
+      "ttft_s": 1.19,
+      "wall_s": 1.251,
+      "decode_tps": 32.63,
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 48,
+        "total_tokens": 50,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 48,
+        "prompt_ms": 941.224,
+        "prompt_per_token_ms": 19.608833333333333,
+        "prompt_per_second": 50.99742463005618,
+        "predicted_n": 2,
+        "predicted_ms": 61.203,
+        "predicted_per_token_ms": 61.203,
+        "predicted_per_second": 16.339068346322893
+      },
+      "content": "Ready",
+      "reasoning_chars": 0,
+      "stream_done": true,
+      "actual_model": "Inkling-2-Mini"
+    }
+  ],
+  "template_token_offset": 0,
+  "failed_trials": [
+    {
+      "id": "128k-2",
+      "target_input_tokens": 131072,
+      "status": "ErrorDeviceLost",
+      "reported_at_release_n_tokens": 127012,
+      "request_precalibrated": true,
+      "usage": null,
+      "content": null,
+      "kernel_evidence": [
+        "ring gfx_0.0.0 timeout, signaled seq=6356782, emitted seq=6356783",
+        "Starting gfx_0.0.0 ring reset",
+        "Ring gfx_0.0.0 reset succeeded",
+        "[drm] device wedged, but recovered through reset"
+      ],
+      "vulkan_evidence": [
+        "radv/amdgpu: The CS has been cancelled because the context is lost. This context is guilty of a hard recovery.",
+        "65.42.271.767 E ggml_vulkan: device lost on Vulkan0",
+        "65.42.271.963 E srv  update_slots: decode() failed: vk::Queue::submit: ErrorDeviceLost",
+        "65.42.271.971 E srv    send_error: task id = 62397, error: decode() failed: vk::Queue::submit: ErrorDeviceLost",
+        "65.42.271.976 I slot      release: id  0 | task 62397 | stop processing: n_tokens = 127012, truncated = 0"
+      ]
+    }
+  ],
+  "suite_status": "finished_with_one_failed_request",
+  "last_primary_event_at": "2026-11-23T08:21:27+08:00",
+  "vision_validation": {
+    "direct_json": true,
+    "expected": {
+      "order": "YOJO-20261012",
+      "amount": 180000,
+      "deposit": 60000,
+      "delivery": "2026-11-18",
+      "red_circles": 3,
+      "blue_squares": 2,
+      "green_triangles": 1
+    },
+    "matching_fields": {
+      "order": true,
+      "amount": false,
+      "deposit": false,
+      "delivery": true,
+      "red_circles": true,
+      "blue_squares": true,
+      "green_triangles": true
+    },
+    "semantic_matching_fields": 7,
+    "manual_review": "金额和定金读数均正确，返回带 CNY 的字符串，与整数期望不一致。"
+  },
+  "code_check": {
+    "valid_inputs": [
+      [
+        "￥1,234.56",
+        "1234.56"
+      ],
+      [
+        "¥100元",
+        "100"
+      ],
+      [
+        "  -￥1,000.00  ",
+        "-1000"
+      ],
+      [
+        "￥1000.50",
+        "1000.50"
+      ],
+      [
+        "1,234",
+        "1234"
+      ],
+      [
+        "0.50元",
+        "0.50"
+      ],
+      [
+        "-12",
+        "-12"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1,234,567.89",
+        "1234567.89"
+      ]
+    ],
+    "invalid_inputs": [
+      "",
+      "   ",
+      "abc",
+      "12.3.4",
+      "1a2",
+      null,
+      123,
+      [],
+      {}
+    ],
+    "results": [
+      {
+        "id": "code-1",
+        "finish": "stop",
+        "passed": true,
+        "code": 0,
+        "detail": "1234.56\n99\n-12.3\nBENCH_CHECKS []\n"
+      },
+      {
+        "id": "code-2",
+        "finish": "stop",
+        "passed": false,
+        "reason": "syntax"
+      }
+    ]
+  },
+  "measurement_resources": {
+    "host_samples": 1077,
+    "vram_max_gib": 30.820323944091797,
+    "ram_available_min_gib": 97.13919448852539,
+    "swap_min_gib": 6.095180511474609,
+    "swap_max_gib": 6.098682403564453,
+    "network_samples": 1051,
+    "both_paths_lost": 0,
+    "kernel_matches": 4,
+    "description": "正式 R9700 测试窗口内采样 1077 次，整卡显存最高 30.82 GiB，系统可用内存最低 97.14 GiB，已用 swap 为 6.10–6.10 GiB。外部有线与无线探测 1051 轮，同时未回应 0 轮。内核记录 gfx ring 超时及重置成功，Vulkan 对应返回 ErrorDeviceLost。已重启 Inkling 服务，并用后续短请求验证。采样可能漏掉瞬时峰值。"
+  },
+  "environment": {
+    "date": "2026-11-23",
+    "cpu": "Xeon E5-2696 v3",
+    "board": "JGINYUE X99-TI D3 PLUS",
+    "gpu": "Radeon AI PRO R9700",
+    "kernel": "7.0.0-43-generic",
+    "backend": "llama.cpp Vulkan b12633 (9c10c94e1)",
+    "context": 262144,
+    "model": "Inkling-2-Mini UD-Q4_K_M",
+    "vision": "mmproj-F16",
+    "kv": "q8_0 / q8_0",
+    "parallel": 1,
+    "model_revision": "45fd08764f2b0bf16b03a5483a80e5c7aaec8772"
+  },
+  "longdoc_manual_review": {
+    "longdoc-1": "六项事实相符，清楚区分金额、审批及付款证据，列出现场证据待核事项。",
+    "longdoc-2": "六项事实相符，未将定金金额写成已经到账，也未将重复模板当作完工凭证。"
+  },
+  "supplemental_code": {
+    "model": "Inkling-2-Mini",
+    "started_at": "2026-11-23T00:22:27.993704+00:00",
+    "points": [
+      {
+        "ttft_s": 0.996,
+        "wall_s": 10.438,
+        "decode_tps": 47.55,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 449,
+          "prompt_tokens": 114,
+          "total_tokens": 563,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "max_tokens": 4096,
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 114,
+          "prompt_ms": 584.435,
+          "prompt_per_token_ms": 5.126622807017544,
+          "prompt_per_second": 195.06018633380958,
+          "predicted_n": 449,
+          "predicted_ms": 9442.09,
+          "predicted_per_token_ms": 21.076093750000002,
+          "predicted_per_second": 47.447122406162194
+        },
+        "content": " # 只输出Python代码\n  import re\n  from decimal import Decimal, InvalidOperation\n\n  def parse_amount(text):\n      if not isinstance(text, str):\n          raise ValueError(\"text must be a string\")\n      s = text.strip()\n      if not s:\n          raise ValueError(\"empty string\")\n      # 允许可选负号，人民币符号，数字（含千位逗号），可选小数部分，可选末尾“元”\n      pattern = r'^(-?)(?:￥|¥)?([0-9]{1,3}(?:,[0-9]{3})*|[0-9]+)(?:\\.([0-9]+))?\\s*元?$'\n      m = re.fullmatch(pattern, s)\n      if not m:\n          raise ValueError(\"invalid amount\")\n      sign, int_part, frac_part = m.groups()\n      int_part = int_part.replace(',', '')\n      frac_part = frac_part or ''\n      try:\n          value = Decimal(f\"{sign}{int_part}.{frac_part}\" if frac_part else f\"{sign}{int_part}\")\n      except InvalidOperation as e:\n          raise ValueError(\"invalid amount\") from e\n      return value\n\n  # 简单示例\n  if __name__ == \"__main__\":\n      print(parse_amount(\"￥1,234.56元\"))\n      print(parse_amount(\"¥99\"))\n      print(parse_amount(\"-1,000.00\"))\n      print(parse_amount(\"  ￥  12,345  元  \"))",
+        "reasoning_chars": 0,
+        "stream_done": true,
+        "actual_model": "Inkling-2-Mini",
+        "id": "code-1"
+      },
+      {
+        "ttft_s": 0.781,
+        "wall_s": 10.481,
+        "decode_tps": 46.49,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 451,
+          "prompt_tokens": 117,
+          "total_tokens": 568,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "max_tokens": 4096,
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 117,
+          "prompt_ms": 611.109,
+          "prompt_per_token_ms": 5.2231538461538465,
+          "prompt_per_second": 191.45520684526,
+          "predicted_n": 451,
+          "predicted_ms": 9700.652,
+          "predicted_per_token_ms": 21.557004444444445,
+          "predicted_per_second": 46.38863449590811
+        },
+        "content": " # 只输出Python代码\n  import re\n  from decimal import Decimal, InvalidOperation\n\n  def parse_amount(text):\n      if not isinstance(text, str):\n          raise ValueError(\"text must be a string\")\n      s = text.strip()\n      if not s:\n          raise ValueError(\"empty string\")\n      # 允许可选负号，人民币符号，数字/逗号/小数点，可选末尾“元”\n      pattern = r'^(-?)(?:￥|¥)?([0-9]{1,3}(?:,[0-9]{3})*|[0-9]+)(?:\\.([0-9]{1,2}))?元?$'\n      m = re.fullmatch(pattern, s)\n      if not m:\n          raise ValueError(\"invalid amount\")\n      sign, int_part, frac_part = m.groups()\n      int_part = int_part.replace(',', '')\n      frac_part = frac_part or '0'\n      # 补齐小数位到两位\n      frac_part = (frac_part + '00')[:2]\n      try:\n          value = Decimal(f\"{sign}{int_part}.{frac_part}\")\n      except InvalidOperation as e:\n          raise ValueError(\"invalid amount\") from e\n      return value\n\n  # 简单示例\n  if __name__ == \"__main__\":\n      print(parse_amount(\"￥1,234.56\"))\n      print(parse_amount(\"¥99元\"))\n      print(parse_amount(\"-12.3\"))\n      print(parse_amount(\"1,000\"))",
+        "reasoning_chars": 0,
+        "stream_done": true,
+        "actual_model": "Inkling-2-Mini",
+        "id": "code-2"
+      }
+    ],
+    "suite": "code-4096",
+    "warmups": [
+      {
+        "ttft_s": 0.541,
+        "wall_s": 0.623,
+        "decode_tps": 24.38,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 47,
+          "total_tokens": 49,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "max_tokens": 32,
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 47,
+          "prompt_ms": 447.953,
+          "prompt_per_token_ms": 9.530914893617021,
+          "prompt_per_second": 104.92172169848176,
+          "predicted_n": 2,
+          "predicted_ms": 81.821,
+          "predicted_per_token_ms": 81.821,
+          "predicted_per_second": 12.221801249068088
+        },
+        "content": "Ready",
+        "reasoning_chars": 0,
+        "stream_done": true,
+        "actual_model": "Inkling-2-Mini"
+      }
+    ],
+    "template_token_offset": 0,
+    "completed_at": "2026-11-23T00:22:50.111993+00:00",
+    "code_check": {
+      "valid_inputs": [
+        [
+          "￥1,234.56",
+          "1234.56"
+        ],
+        [
+          "¥100元",
+          "100"
+        ],
+        [
+          "  -￥1,000.00  ",
+          "-1000"
+        ],
+        [
+          "￥1000.50",
+          "1000.50"
+        ],
+        [
+          "1,234",
+          "1234"
+        ],
+        [
+          "0.50元",
+          "0.50"
+        ],
+        [
+          "-12",
+          "-12"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1,234,567.89",
+          "1234567.89"
+        ]
+      ],
+      "invalid_inputs": [
+        "",
+        "   ",
+        "abc",
+        "12.3.4",
+        "1a2",
+        null,
+        123,
+        [],
+        {}
+      ],
+      "results": [
+        {
+          "id": "code-1",
+          "finish": "stop",
+          "passed": false,
+          "reason": "syntax"
+        },
+        {
+          "id": "code-2",
+          "finish": "stop",
+          "passed": false,
+          "reason": "syntax"
+        }
+      ]
+    }
+  },
+  "depth_summary_review": {
+    "8k-1": "六项事实与材料一致，有交代施工、审批和付款所需证据。",
+    "8k-2": "六项事实与材料一致，区分已收定金和未经证实的公司付款。",
+    "32k-1": "输出分段中文，未遵守单个 JSON 对象要求。人工逐项核对正文，六项事实均在，现场情况列为待核。",
+    "32k-2": "六项事实相符，未将施工、交付、付款或验收写为已经完成。",
+    "64k-1": "订单号多带了测试编号的后缀，结构字段和摘要均写错订单号。另五项事实相符，审批和付款边界保留。",
+    "64k-2": "六项事实均匹配；区分已收定金、审批及付款凭证，未将施工进度或验收写成事实。",
+    "128k-1": "六项事实和原材料相符；没有虚构付款、施工进度或客户签字。摘要 425 字，短于约 650 字的要求。",
+    "128k-2": "预填时 GPU 图形队列超时，Vulkan 返回 ErrorDeviceLost，未返回正文、usage 或六项字段，无法进行语义评分。"
+  },
+  "prefill_progress_128k": [
+    [
+      {
+        "tokens": 51238,
+        "elapsed_s": 89.57
+      },
+      {
+        "tokens": 102438,
+        "elapsed_s": 254.15
+      },
+      {
+        "tokens": 130812,
+        "elapsed_s": 753.41
+      }
+    ],
+    [
+      {
+        "tokens": 51236,
+        "elapsed_s": 87.42
+      },
+      {
+        "tokens": 102436,
+        "elapsed_s": 253.03
+      },
+      {
+        "tokens": 124964,
+        "elapsed_s": 649.18
+      }
+    ]
+  ]
+}
