@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "record_date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "status": "blocked_before_host_login",
+  "reason": "Execution environment DNS/TCP path unavailable; both remote and LAN SSH unreachable. Device power state unknown.",
+  "download_node": {
+    "status": "not_changed",
+    "reason": "No host login; existing downloads and network configuration untouched."
+  },
+  "x99": {
+    "hardware": "Xeon E5-2696 v3 / 128GB DDR3 / R9700 32GB (historical inventory)",
+    "target": "Qwen4-35B-A3B GSQ-RCO-Q4_K_S / Strata HIP",
+    "deployment": "not_started",
+    "text": null,
+    "image_ocr": null,
+    "image_long": null
+  },
+  "m1_max": {
+    "hardware": "Apple M1 Max 64GB",
+    "historical_reference": {
+      "date": "2026-12-21",
+      "model": "Qwen4-35B-A3B 4bit + DFlash2",
+      "backend": "oMLX 0.8.6 (recorded)",
+      "short_warm_median_tps": 122.52,
+      "provenance": "Prior recorded user baseline, raw run logs not imported or reverified; not a comparable fresh sample."
+    },
+    "text": null,
+    "image_ocr": null,
+    "image_long": null
+  },
+  "runner_validation": {
+    "python_compile": "passed",
+    "mock_sse_image_payload_ocr_short_output_and_model_identity": "passed",
+    "hardware_test": "not_run"
+  },
+  "production_changes": false
+}
