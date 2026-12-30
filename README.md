@@ -18,9 +18,9 @@
 
 - [X99 / R9700 Q4 部署与复测（2026-12-30）](docs/x99-qwen4-q4-20261230.md)
 - [Apple M1 Max 64GB 专区 / M1 Max benchmark area](docs/m1-max/README.md)
-- [跨平台图文测速脚本](scripts/bench-qwen4-multimodal.py) · [本次状态记录](results/2026-12-30-qwen4-status.json)
+- [跨平台图文测速脚本](scripts/bench-qwen4-multimodal.py) · [初始状态记录](results/2026-12-30-qwen4-status.json)
 
-本轮主机远程连接未建立，尚无新实测数据。M1 旧基线 122.52 tok/s 单列为历史参考；外部测评不计入本机成绩。
+M1 Max 本机文字生成中位 52.42 tok/s，严格 OCR 三次均为 7/7，读图长回答有一次漏读。X99 已连通，正在准备权重。M1 旧基线 122.52 tok/s 单列为历史参考；外部测评不计入本机成绩。
 
 ---
 
