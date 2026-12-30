@@ -1,0 +1,133 @@
+{
+  "sample": "24 consecutive annotated frames",
+  "fps": 2,
+  "jpeg_px": [
+    618,
+    1100
+  ],
+  "ffmpeg_qv": 5,
+  "images_per_call": 1,
+  "parallel": 1,
+  "temperature": 0.1,
+  "max_tokens": 8192,
+  "enable_thinking": false,
+  "correction": {
+    "frequency_penalty": 0.25,
+    "presence_penalty": 0.3
+  },
+  "source_sha256": {
+    "extract_fingerprint.py": "1e8d7282b039d56ba1fb33545d23938623b7925af58b075c9f2a34b664f83a64",
+    "benchmark_fingerprint.py": "1c5114daca05621fc298b909f3151123800064055bb96bbebcaed0de986934f7",
+    "score_fingerprint_benchmark.py": "67a467e8e721ee0bbf9c70193efe2de4f1cfa3ca0e13992c899a9b35107d226c"
+  },
+  "results": {
+    "m1": {
+      "batch": 1,
+      "status": "measured",
+      "frames_planned": 24,
+      "frames_valid": 24,
+      "seconds": 406.43,
+      "sec_per_valid": 16.935,
+      "requests": 36,
+      "batches": 24,
+      "batches_retried": 7,
+      "aligned_complete_fields": 24,
+      "title_frames": 13,
+      "ocr_exact": 10,
+      "title_exact": 6,
+      "direction_exact": 6,
+      "title_types_hit": 3,
+      "title_types_total": 3,
+      "false_title_frames": 0,
+      "clear_negative_frames": 11,
+      "valid_negative_frames": 11,
+      "box_iou": 0.433,
+      "translation_anchors_hit": 2,
+      "anchors": 3,
+      "object_hits": 23,
+      "object_total": 24,
+      "scene_hits": 18,
+      "scene_total": 21,
+      "output_tokens": 19253,
+      "actual_model": "Qwen4-35B-A3B-4bit",
+      "warmup_s": 0.4695333749987185,
+      "input_tokens": 72417,
+      "truncations": 0,
+      "fixed_output": [
+        {
+          "frame": 0,
+          "tokens": 128,
+          "seconds": 5.773383708088659,
+          "ttft": 3.570776249980554
+        },
+        {
+          "frame": 5,
+          "tokens": 128,
+          "seconds": 1.8191914580529556,
+          "ttft": 0.19623962498735636
+        },
+        {
+          "frame": 10,
+          "tokens": 128,
+          "seconds": 1.9621393328998238,
+          "ttft": 0.24367899994831532
+        }
+      ],
+      "median_128_s": 1.962
+    },
+    "x99": {
+      "batch": 1,
+      "status": "measured",
+      "frames_planned": 24,
+      "frames_valid": 24,
+      "seconds": 84.22,
+      "sec_per_valid": 3.509,
+      "requests": 27,
+      "batches": 24,
+      "batches_retried": 3,
+      "aligned_complete_fields": 24,
+      "title_frames": 13,
+      "ocr_exact": 11,
+      "title_exact": 10,
+      "direction_exact": 10,
+      "title_types_hit": 3,
+      "title_types_total": 3,
+      "false_title_frames": 0,
+      "clear_negative_frames": 11,
+      "valid_negative_frames": 11,
+      "box_iou": 0.597,
+      "translation_anchors_hit": 3,
+      "anchors": 3,
+      "object_hits": 23,
+      "object_total": 24,
+      "scene_hits": 19,
+      "scene_total": 21,
+      "output_tokens": 11206,
+      "actual_model": "qwen4-35b-a3b-gsq-rco-q4_k_s",
+      "warmup_s": 0.572609959053807,
+      "input_tokens": 65325,
+      "truncations": 0,
+      "fixed_output": [
+        {
+          "frame": 0,
+          "tokens": 128,
+          "seconds": 1.1873791250400245,
+          "ttft": 0.47122870897874236
+        },
+        {
+          "frame": 5,
+          "tokens": 128,
+          "seconds": 1.4030627920292318,
+          "ttft": 0.6378653750289232
+        },
+        {
+          "frame": 10,
+          "tokens": 128,
+          "seconds": 1.2977739579509944,
+          "ttft": 0.6064211250049993
+        }
+      ],
+      "median_128_s": 1.298
+    }
+  }
+}

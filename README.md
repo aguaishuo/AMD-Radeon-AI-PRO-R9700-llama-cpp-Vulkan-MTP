@@ -4,7 +4,7 @@
 
 | 日期 | 测试记录 |
 |---|---|
-| 2026-12-30 | [M1 Max Qwen4 图文、120K 检索与历史对照](docs/m1-max/README.md) · [X99 Q4 部署](docs/x99-qwen4-q4-20261230.md) |
+| 2026-12-30 | [M1 Max Qwen4 图文、120K 检索与历史对照](docs/m1-max/README.md) · [X99 B 槽与 M1 实测对比](docs/x99-qwen4-q4-20261230.md) |
 | 2026-11-23 | [X99 · Inkling 2 Mini 常用任务、视觉与四档上下文](docs/x99-inkling-20261123.md) |
 | 2026-11-16 | [X99 · 标准 27B 与 Flash 四档上下文，对照旧 HP](docs/x99-vs-hp-27b-flash-context-20261116.md) |
 | 2026-11-05 | [X99 · 27B 换机复测](docs/x99-27b-retest-20261105.md) |
@@ -25,13 +25,22 @@
 
 ---
 
-## Qwen4 图文专项 / Qwen4 text & vision
+## Qwen4 图文、视频指纹与 120K 对比
 
-- [X99 / R9700 Q4 部署与复测（2026-12-30）](docs/x99-qwen4-q4-20261230.md)
-- [Apple M1 Max 64GB 专区 / M1 Max benchmark area](docs/m1-max/README.md)
-- [跨平台图文测速脚本](scripts/bench-qwen4-multimodal.py) · [初始状态记录](results/2026-12-30-qwen4-status.json)
+[双机实测报告及部署设置](docs/x99-qwen4-q4-20261230.md) · [M1 Max 图片参数及历史数据](docs/m1-max/README.md) · [图文测速脚本](scripts/bench-qwen4-multimodal.py) · [长上下文检索脚本](scripts/bench-qwen4-recall.py)
 
-M1 Max 本机文字生成中位 52.42 tok/s，严格 OCR 三次均为 7/7，读图长回答有一次漏读。X99 已连通，正在准备权重。M1 旧基线 122.52 tok/s 单列为历史参考；外部测评不计入本机成绩。
+2026-12-30，两台机器均运行 Qwen4-35B-A3B 和 DFlash2。模型已加载后测量，单并发。首字、解码和指纹耗时按不同任务分别统计。
+
+| 测试 | X99 + R9700，Strata HIP | M1 Max 64 GB，oMLX |
+|---|---:|---:|
+| 中文长文解码 | 117.52 tok/s | 52.42 tok/s |
+| 订单图 OCR | 3 次均 7/7 | 3 次均 7/7 |
+| 读图长回答解码 | 163.54 tok/s | 53.82 tok/s |
+| 24 帧指纹累计 | 84.22 秒 | 406.43 秒 |
+| 严格原标题命中 | 10/13 | 6/13 |
+| 120K 检索首字 | 15.748 秒 | 254.884 秒 |
+
+两台机器四档检索均通过。每帧耗时含结构纠错，M1 多输出 8047 tokens。不同量化和推理框架会影响速度与内容质量。
 
 ---
 
