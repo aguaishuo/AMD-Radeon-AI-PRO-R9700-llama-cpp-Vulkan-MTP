@@ -4,6 +4,7 @@
 
 | 日期 | 测试记录 |
 |---|---|
+| 2026-12-30 | [M1 Max Qwen4 图文、120K 检索与历史对照](docs/m1-max/README.md) · [X99 Q4 部署](docs/x99-qwen4-q4-20261230.md) |
 | 2026-11-23 | [X99 · Inkling 2 Mini 常用任务、视觉与四档上下文](docs/x99-inkling-20261123.md) |
 | 2026-11-16 | [X99 · 标准 27B 与 Flash 四档上下文，对照旧 HP](docs/x99-vs-hp-27b-flash-context-20261116.md) |
 | 2026-11-05 | [X99 · 27B 换机复测](docs/x99-27b-retest-20261105.md) |
@@ -21,6 +22,16 @@
 [![GPU](https://img.shields.io/badge/GPU-AMD%20Radeon%20AI%20PRO%20R9700-red)](https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/r9700.html)
 [![Backend](https://img.shields.io/badge/Backend-Vulkan%20%2B%20vLLM-blue)](docs/native-vllm-four-slots-20261013.md)
 [![Discussion](https://img.shields.io/badge/Discussion-%2319890-blue)](https://github.com/ggml-org/llama.cpp/discussions/19890)
+
+---
+
+## Qwen4 图文专项 / Qwen4 text & vision
+
+- [X99 / R9700 Q4 部署与复测（2026-12-30）](docs/x99-qwen4-q4-20261230.md)
+- [Apple M1 Max 64GB 专区 / M1 Max benchmark area](docs/m1-max/README.md)
+- [跨平台图文测速脚本](scripts/bench-qwen4-multimodal.py) · [初始状态记录](results/2026-12-30-qwen4-status.json)
+
+M1 Max 本机文字生成中位 52.42 tok/s，严格 OCR 三次均为 7/7，读图长回答有一次漏读。X99 已连通，正在准备权重。M1 旧基线 122.52 tok/s 单列为历史参考；外部测评不计入本机成绩。
 
 ---
 
